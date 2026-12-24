@@ -1,0 +1,176 @@
+{
+  "python": "3.11.15",
+  "torch": "2.12.1+cu132",
+  "torchvision": "0.27.1+cu132",
+  "device": "cpu",
+  "threads": 4,
+  "seed": 42,
+  "num_workers": 0,
+  "batch_size": 4,
+  "split": "train",
+  "optimizer": "SGD",
+  "learning_rate": 0.01,
+  "steps_per_model": 1,
+  "datasets": {
+    "food101": {
+      "class_names": [
+        "sushi",
+        "tacos",
+        "takoyaki",
+        "tiramisu",
+        "tuna_tartare",
+        "waffles"
+      ],
+      "sample_ids": [
+        "takoyaki/1652301",
+        "tacos/3455885",
+        "tacos/1832182",
+        "takoyaki/985307"
+      ],
+      "targets": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "input": [
+        4,
+        3,
+        224,
+        224
+      ],
+      "checks": [
+        {
+          "mode": "scratch",
+          "weights": null,
+          "parameters": {
+            "total": 11179590,
+            "trainable": 11179590,
+            "frozen": 0
+          },
+          "features": [
+            4,
+            512
+          ],
+          "logits": [
+            4,
+            6
+          ],
+          "initial_cross_entropy": 1.8800218105316162,
+          "batchnorm_layers": 20,
+          "backbone_parameter_tensors_changed": 60,
+          "backbone_buffers_changed": 60,
+          "head_weight_and_bias_changed": true,
+          "gradient_check": "passed",
+          "inference_check": "passed"
+        },
+        {
+          "mode": "transfer",
+          "weights": "IMAGENET1K_V1",
+          "parameters": {
+            "total": 11179590,
+            "trainable": 3078,
+            "frozen": 11176512
+          },
+          "features": [
+            4,
+            512
+          ],
+          "logits": [
+            4,
+            6
+          ],
+          "initial_cross_entropy": 2.129485607147217,
+          "batchnorm_layers": 20,
+          "backbone_parameter_tensors_changed": 0,
+          "backbone_buffers_changed": 0,
+          "head_weight_and_bias_changed": true,
+          "gradient_check": "passed",
+          "inference_check": "passed"
+        }
+      ]
+    },
+    "imagenette": {
+      "class_names": [
+        "tench",
+        "English springer",
+        "cassette player",
+        "chain saw",
+        "church",
+        "French horn",
+        "garbage truck",
+        "gas pump",
+        "golf ball",
+        "parachute"
+      ],
+      "sample_ids": [
+        "n03417042/n03417042_15903.JPEG",
+        "n03028079/n03028079_26108.JPEG",
+        "n03888257/n03888257_24204.JPEG",
+        "n02979186/n02979186_254.JPEG"
+      ],
+      "targets": [
+        6,
+        4,
+        9,
+        2
+      ],
+      "input": [
+        4,
+        3,
+        224,
+        224
+      ],
+      "checks": [
+        {
+          "mode": "scratch",
+          "weights": null,
+          "parameters": {
+            "total": 11181642,
+            "trainable": 11181642,
+            "frozen": 0
+          },
+          "features": [
+            4,
+            512
+          ],
+          "logits": [
+            4,
+            10
+          ],
+          "initial_cross_entropy": 2.58585262298584,
+          "batchnorm_layers": 20,
+          "backbone_parameter_tensors_changed": 60,
+          "backbone_buffers_changed": 60,
+          "head_weight_and_bias_changed": true,
+          "gradient_check": "passed",
+          "inference_check": "passed"
+        },
+        {
+          "mode": "transfer",
+          "weights": "IMAGENET1K_V1",
+          "parameters": {
+            "total": 11181642,
+            "trainable": 5130,
+            "frozen": 11176512
+          },
+          "features": [
+            4,
+            512
+          ],
+          "logits": [
+            4,
+            10
+          ],
+          "initial_cross_entropy": 3.0070090293884277,
+          "batchnorm_layers": 20,
+          "backbone_parameter_tensors_changed": 0,
+          "backbone_buffers_changed": 0,
+          "head_weight_and_bias_changed": true,
+          "gradient_check": "passed",
+          "inference_check": "passed"
+        }
+      ]
+    }
+  }
+}

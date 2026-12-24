@@ -1,0 +1,412 @@
+dataset,method,truth,predicted,count
+food101,hsv,sushi,tacos,55
+food101,hsv,takoyaki,sushi,51
+food101,hsv,waffles,tiramisu,48
+food101,hsv,tacos,sushi,43
+food101,hsv,tuna_tartare,tacos,43
+food101,hsv,takoyaki,waffles,41
+food101,hsv,takoyaki,tacos,39
+food101,hsv,tiramisu,waffles,39
+food101,hsv,takoyaki,tiramisu,38
+food101,hsv,tuna_tartare,sushi,38
+food101,hsv,sushi,tiramisu,34
+food101,hsv,tuna_tartare,takoyaki,33
+food101,hsv,tuna_tartare,tiramisu,32
+food101,hsv,tiramisu,takoyaki,31
+food101,hsv,waffles,takoyaki,31
+food101,hsv,waffles,tacos,30
+food101,hsv,tuna_tartare,waffles,29
+food101,hsv,tiramisu,sushi,28
+food101,hsv,tacos,waffles,27
+food101,hsv,tiramisu,tacos,26
+food101,hsv,waffles,sushi,26
+food101,hsv,tacos,tiramisu,25
+food101,hsv,tacos,tuna_tartare,25
+food101,hsv,sushi,tuna_tartare,23
+food101,hsv,sushi,waffles,21
+food101,hsv,takoyaki,tuna_tartare,21
+food101,hsv,sushi,takoyaki,20
+food101,hsv,tacos,takoyaki,20
+food101,hsv,tiramisu,tuna_tartare,19
+food101,hsv,waffles,tuna_tartare,11
+food101,sift,takoyaki,tacos,64
+food101,sift,tiramisu,tuna_tartare,43
+food101,sift,tacos,takoyaki,42
+food101,sift,takoyaki,waffles,38
+food101,sift,tuna_tartare,tiramisu,37
+food101,sift,waffles,takoyaki,36
+food101,sift,tiramisu,sushi,34
+food101,sift,tuna_tartare,sushi,34
+food101,sift,sushi,tacos,33
+food101,sift,tacos,sushi,32
+food101,sift,waffles,tuna_tartare,30
+food101,sift,tacos,tiramisu,29
+food101,sift,tacos,waffles,29
+food101,sift,takoyaki,tuna_tartare,29
+food101,sift,sushi,waffles,26
+food101,sift,tiramisu,takoyaki,26
+food101,sift,sushi,tuna_tartare,25
+food101,sift,tuna_tartare,waffles,24
+food101,sift,tuna_tartare,takoyaki,23
+food101,sift,sushi,tiramisu,22
+food101,sift,tiramisu,waffles,22
+food101,sift,takoyaki,sushi,21
+food101,sift,tacos,tuna_tartare,20
+food101,sift,waffles,sushi,20
+food101,sift,waffles,tiramisu,20
+food101,sift,sushi,takoyaki,19
+food101,sift,takoyaki,tiramisu,18
+food101,sift,waffles,tacos,17
+food101,sift,tiramisu,tacos,16
+food101,sift,tuna_tartare,tacos,16
+food101,scratch,takoyaki,tacos,38
+food101,scratch,tuna_tartare,tacos,27
+food101,scratch,sushi,tacos,26
+food101,scratch,tacos,takoyaki,25
+food101,scratch,sushi,tuna_tartare,20
+food101,scratch,tuna_tartare,sushi,19
+food101,scratch,waffles,takoyaki,19
+food101,scratch,tacos,tuna_tartare,18
+food101,scratch,tiramisu,waffles,18
+food101,scratch,takoyaki,sushi,15
+food101,scratch,takoyaki,waffles,15
+food101,scratch,waffles,tiramisu,15
+food101,scratch,tuna_tartare,tiramisu,14
+food101,scratch,tacos,sushi,13
+food101,scratch,tacos,waffles,13
+food101,scratch,sushi,waffles,11
+food101,scratch,takoyaki,tuna_tartare,11
+food101,scratch,waffles,tacos,10
+food101,scratch,tiramisu,takoyaki,9
+food101,scratch,sushi,takoyaki,8
+food101,scratch,sushi,tiramisu,6
+food101,scratch,tiramisu,sushi,6
+food101,scratch,tuna_tartare,takoyaki,6
+food101,scratch,takoyaki,tiramisu,5
+food101,scratch,tiramisu,tuna_tartare,5
+food101,scratch,waffles,sushi,5
+food101,scratch,tuna_tartare,waffles,3
+food101,scratch,tacos,tiramisu,2
+food101,scratch,waffles,tuna_tartare,2
+food101,scratch,tiramisu,tacos,1
+food101,transfer,tuna_tartare,tacos,19
+food101,transfer,takoyaki,tacos,14
+food101,transfer,sushi,tuna_tartare,13
+food101,transfer,sushi,tacos,12
+food101,transfer,tacos,tuna_tartare,12
+food101,transfer,tuna_tartare,sushi,10
+food101,transfer,tuna_tartare,takoyaki,10
+food101,transfer,tacos,takoyaki,9
+food101,transfer,takoyaki,tuna_tartare,9
+food101,transfer,takoyaki,waffles,8
+food101,transfer,sushi,waffles,7
+food101,transfer,takoyaki,sushi,7
+food101,transfer,tiramisu,waffles,7
+food101,transfer,tuna_tartare,waffles,7
+food101,transfer,sushi,takoyaki,5
+food101,transfer,tiramisu,tuna_tartare,5
+food101,transfer,waffles,takoyaki,5
+food101,transfer,waffles,tuna_tartare,5
+food101,transfer,tacos,sushi,4
+food101,transfer,tuna_tartare,tiramisu,4
+food101,transfer,waffles,sushi,4
+food101,transfer,waffles,tiramisu,4
+food101,transfer,tacos,waffles,3
+food101,transfer,tiramisu,sushi,3
+food101,transfer,waffles,tacos,3
+food101,transfer,tacos,tiramisu,2
+food101,transfer,tiramisu,tacos,2
+food101,transfer,takoyaki,tiramisu,1
+food101,transfer,tiramisu,takoyaki,1
+imagenette,hsv,church,parachute,81
+imagenette,hsv,chain saw,cassette player,78
+imagenette,hsv,chain saw,tench,73
+imagenette,hsv,gas pump,garbage truck,70
+imagenette,hsv,church,French horn,69
+imagenette,hsv,English springer,tench,64
+imagenette,hsv,gas pump,cassette player,61
+imagenette,hsv,chain saw,English springer,51
+imagenette,hsv,garbage truck,cassette player,51
+imagenette,hsv,gas pump,French horn,49
+imagenette,hsv,golf ball,tench,48
+imagenette,hsv,French horn,English springer,44
+imagenette,hsv,golf ball,parachute,44
+imagenette,hsv,garbage truck,parachute,43
+imagenette,hsv,English springer,garbage truck,39
+imagenette,hsv,French horn,cassette player,38
+imagenette,hsv,French horn,tench,36
+imagenette,hsv,golf ball,garbage truck,36
+imagenette,hsv,tench,golf ball,36
+imagenette,hsv,cassette player,garbage truck,35
+imagenette,hsv,gas pump,English springer,35
+imagenette,hsv,gas pump,tench,34
+imagenette,hsv,English springer,French horn,33
+imagenette,hsv,golf ball,cassette player,33
+imagenette,hsv,French horn,church,32
+imagenette,hsv,cassette player,French horn,32
+imagenette,hsv,golf ball,French horn,32
+imagenette,hsv,cassette player,English springer,31
+imagenette,hsv,chain saw,French horn,31
+imagenette,hsv,English springer,golf ball,30
+imagenette,hsv,garbage truck,tench,30
+imagenette,hsv,golf ball,English springer,30
+imagenette,hsv,church,English springer,25
+imagenette,hsv,church,garbage truck,25
+imagenette,hsv,church,golf ball,25
+imagenette,hsv,tench,French horn,25
+imagenette,hsv,English springer,cassette player,24
+imagenette,hsv,chain saw,garbage truck,24
+imagenette,hsv,garbage truck,English springer,24
+imagenette,hsv,gas pump,parachute,24
+imagenette,hsv,English springer,parachute,23
+imagenette,hsv,golf ball,church,23
+imagenette,hsv,French horn,gas pump,22
+imagenette,hsv,church,cassette player,22
+imagenette,hsv,garbage truck,gas pump,22
+imagenette,hsv,tench,garbage truck,22
+imagenette,hsv,cassette player,gas pump,21
+imagenette,hsv,chain saw,church,21
+imagenette,hsv,chain saw,gas pump,21
+imagenette,hsv,gas pump,chain saw,21
+imagenette,hsv,parachute,golf ball,21
+imagenette,hsv,French horn,garbage truck,20
+imagenette,hsv,chain saw,golf ball,20
+imagenette,hsv,gas pump,church,20
+imagenette,hsv,parachute,tench,20
+imagenette,hsv,tench,English springer,20
+imagenette,hsv,parachute,garbage truck,18
+imagenette,hsv,tench,cassette player,18
+imagenette,hsv,French horn,golf ball,17
+imagenette,hsv,cassette player,parachute,17
+imagenette,hsv,cassette player,tench,16
+imagenette,hsv,garbage truck,church,16
+imagenette,hsv,parachute,cassette player,16
+imagenette,hsv,French horn,parachute,15
+imagenette,hsv,church,tench,15
+imagenette,hsv,garbage truck,golf ball,15
+imagenette,hsv,golf ball,chain saw,15
+imagenette,hsv,parachute,English springer,15
+imagenette,hsv,chain saw,parachute,14
+imagenette,hsv,gas pump,golf ball,14
+imagenette,hsv,golf ball,gas pump,14
+imagenette,hsv,parachute,church,14
+imagenette,hsv,English springer,gas pump,13
+imagenette,hsv,cassette player,church,13
+imagenette,hsv,church,chain saw,13
+imagenette,hsv,parachute,gas pump,13
+imagenette,hsv,garbage truck,chain saw,12
+imagenette,hsv,English springer,chain saw,11
+imagenette,hsv,English springer,church,10
+imagenette,hsv,French horn,chain saw,10
+imagenette,hsv,cassette player,chain saw,10
+imagenette,hsv,garbage truck,French horn,10
+imagenette,hsv,parachute,French horn,10
+imagenette,hsv,tench,parachute,10
+imagenette,hsv,church,gas pump,9
+imagenette,hsv,tench,church,9
+imagenette,hsv,cassette player,golf ball,5
+imagenette,hsv,tench,gas pump,4
+imagenette,hsv,parachute,chain saw,3
+imagenette,hsv,tench,chain saw,3
+imagenette,sift,chain saw,tench,84
+imagenette,sift,garbage truck,gas pump,73
+imagenette,sift,tench,English springer,72
+imagenette,sift,gas pump,cassette player,70
+imagenette,sift,church,French horn,67
+imagenette,sift,tench,golf ball,67
+imagenette,sift,English springer,tench,53
+imagenette,sift,church,gas pump,53
+imagenette,sift,gas pump,garbage truck,50
+imagenette,sift,English springer,golf ball,47
+imagenette,sift,chain saw,cassette player,46
+imagenette,sift,chain saw,English springer,43
+imagenette,sift,chain saw,parachute,43
+imagenette,sift,garbage truck,church,41
+imagenette,sift,church,parachute,39
+imagenette,sift,gas pump,French horn,39
+imagenette,sift,English springer,parachute,38
+imagenette,sift,church,tench,38
+imagenette,sift,chain saw,golf ball,37
+imagenette,sift,garbage truck,French horn,36
+imagenette,sift,church,garbage truck,34
+imagenette,sift,French horn,garbage truck,31
+imagenette,sift,cassette player,gas pump,31
+imagenette,sift,French horn,gas pump,30
+imagenette,sift,chain saw,French horn,29
+imagenette,sift,garbage truck,cassette player,29
+imagenette,sift,cassette player,French horn,27
+imagenette,sift,garbage truck,tench,26
+imagenette,sift,French horn,cassette player,25
+imagenette,sift,chain saw,church,25
+imagenette,sift,golf ball,tench,25
+imagenette,sift,tench,church,25
+imagenette,sift,French horn,tench,24
+imagenette,sift,gas pump,church,23
+imagenette,sift,golf ball,parachute,23
+imagenette,sift,English springer,French horn,22
+imagenette,sift,chain saw,garbage truck,22
+imagenette,sift,golf ball,French horn,22
+imagenette,sift,golf ball,cassette player,22
+imagenette,sift,parachute,English springer,22
+imagenette,sift,parachute,French horn,22
+imagenette,sift,tench,parachute,22
+imagenette,sift,cassette player,parachute,21
+imagenette,sift,French horn,English springer,20
+imagenette,sift,church,cassette player,20
+imagenette,sift,garbage truck,parachute,20
+imagenette,sift,parachute,cassette player,20
+imagenette,sift,tench,French horn,20
+imagenette,sift,chain saw,gas pump,19
+imagenette,sift,church,English springer,19
+imagenette,sift,golf ball,English springer,19
+imagenette,sift,church,chain saw,18
+imagenette,sift,garbage truck,English springer,18
+imagenette,sift,parachute,church,18
+imagenette,sift,French horn,church,16
+imagenette,sift,gas pump,parachute,16
+imagenette,sift,English springer,church,15
+imagenette,sift,gas pump,tench,15
+imagenette,sift,tench,garbage truck,14
+imagenette,sift,French horn,golf ball,13
+imagenette,sift,tench,chain saw,13
+imagenette,sift,garbage truck,golf ball,12
+imagenette,sift,English springer,garbage truck,11
+imagenette,sift,cassette player,golf ball,11
+imagenette,sift,garbage truck,chain saw,11
+imagenette,sift,gas pump,golf ball,11
+imagenette,sift,parachute,garbage truck,11
+imagenette,sift,parachute,tench,11
+imagenette,sift,gas pump,English springer,10
+imagenette,sift,gas pump,chain saw,10
+imagenette,sift,golf ball,gas pump,10
+imagenette,sift,parachute,golf ball,10
+imagenette,sift,French horn,chain saw,9
+imagenette,sift,French horn,parachute,9
+imagenette,sift,cassette player,garbage truck,9
+imagenette,sift,English springer,cassette player,8
+imagenette,sift,English springer,chain saw,8
+imagenette,sift,English springer,gas pump,7
+imagenette,sift,cassette player,church,7
+imagenette,sift,cassette player,tench,7
+imagenette,sift,church,golf ball,7
+imagenette,sift,cassette player,English springer,6
+imagenette,sift,golf ball,chain saw,6
+imagenette,sift,parachute,chain saw,5
+imagenette,sift,tench,cassette player,5
+imagenette,sift,golf ball,church,4
+imagenette,sift,parachute,gas pump,4
+imagenette,sift,tench,gas pump,3
+imagenette,sift,golf ball,garbage truck,2
+imagenette,sift,cassette player,chain saw,1
+imagenette,scratch,gas pump,cassette player,32
+imagenette,scratch,parachute,golf ball,25
+imagenette,scratch,French horn,chain saw,23
+imagenette,scratch,chain saw,cassette player,23
+imagenette,scratch,chain saw,French horn,22
+imagenette,scratch,tench,chain saw,21
+imagenette,scratch,parachute,chain saw,20
+imagenette,scratch,garbage truck,gas pump,19
+imagenette,scratch,chain saw,golf ball,18
+imagenette,scratch,garbage truck,chain saw,18
+imagenette,scratch,tench,golf ball,18
+imagenette,scratch,French horn,church,17
+imagenette,scratch,cassette player,gas pump,17
+imagenette,scratch,chain saw,English springer,17
+imagenette,scratch,gas pump,chain saw,17
+imagenette,scratch,English springer,chain saw,16
+imagenette,scratch,church,gas pump,16
+imagenette,scratch,gas pump,garbage truck,16
+imagenette,scratch,garbage truck,cassette player,15
+imagenette,scratch,golf ball,parachute,15
+imagenette,scratch,gas pump,church,14
+imagenette,scratch,golf ball,chain saw,14
+imagenette,scratch,French horn,gas pump,13
+imagenette,scratch,chain saw,garbage truck,12
+imagenette,scratch,church,golf ball,12
+imagenette,scratch,French horn,cassette player,11
+imagenette,scratch,chain saw,tench,11
+imagenette,scratch,gas pump,French horn,11
+imagenette,scratch,chain saw,gas pump,10
+imagenette,scratch,chain saw,parachute,10
+imagenette,scratch,church,French horn,10
+imagenette,scratch,gas pump,golf ball,10
+imagenette,scratch,English springer,golf ball,9
+imagenette,scratch,cassette player,garbage truck,9
+imagenette,scratch,church,parachute,9
+imagenette,scratch,garbage truck,church,9
+imagenette,scratch,golf ball,English springer,9
+imagenette,scratch,French horn,golf ball,7
+imagenette,scratch,garbage truck,French horn,7
+imagenette,scratch,tench,English springer,7
+imagenette,scratch,tench,cassette player,7
+imagenette,scratch,cassette player,chain saw,6
+imagenette,scratch,cassette player,golf ball,6
+imagenette,scratch,golf ball,French horn,6
+imagenette,scratch,golf ball,church,6
+imagenette,scratch,golf ball,tench,6
+imagenette,scratch,English springer,tench,5
+imagenette,scratch,French horn,English springer,5
+imagenette,scratch,cassette player,French horn,5
+imagenette,scratch,church,chain saw,5
+imagenette,scratch,parachute,church,5
+imagenette,scratch,parachute,gas pump,5
+imagenette,scratch,English springer,parachute,4
+imagenette,scratch,cassette player,parachute,4
+imagenette,scratch,chain saw,church,4
+imagenette,scratch,garbage truck,golf ball,4
+imagenette,scratch,gas pump,parachute,4
+imagenette,scratch,golf ball,cassette player,4
+imagenette,scratch,parachute,tench,4
+imagenette,scratch,tench,French horn,4
+imagenette,scratch,English springer,French horn,3
+imagenette,scratch,French horn,parachute,3
+imagenette,scratch,French horn,tench,3
+imagenette,scratch,cassette player,church,3
+imagenette,scratch,church,cassette player,3
+imagenette,scratch,church,garbage truck,3
+imagenette,scratch,garbage truck,parachute,3
+imagenette,scratch,golf ball,garbage truck,3
+imagenette,scratch,parachute,English springer,3
+imagenette,scratch,parachute,garbage truck,3
+imagenette,scratch,English springer,cassette player,2
+imagenette,scratch,English springer,church,2
+imagenette,scratch,English springer,garbage truck,2
+imagenette,scratch,French horn,garbage truck,2
+imagenette,scratch,gas pump,tench,2
+imagenette,scratch,golf ball,gas pump,2
+imagenette,scratch,parachute,French horn,2
+imagenette,scratch,parachute,cassette player,2
+imagenette,scratch,tench,church,2
+imagenette,scratch,tench,parachute,2
+imagenette,scratch,cassette player,English springer,1
+imagenette,scratch,cassette player,tench,1
+imagenette,scratch,church,tench,1
+imagenette,scratch,garbage truck,English springer,1
+imagenette,scratch,tench,garbage truck,1
+imagenette,transfer,chain saw,cassette player,4
+imagenette,transfer,chain saw,gas pump,4
+imagenette,transfer,garbage truck,chain saw,3
+imagenette,transfer,gas pump,cassette player,3
+imagenette,transfer,gas pump,chain saw,3
+imagenette,transfer,golf ball,parachute,3
+imagenette,transfer,cassette player,French horn,2
+imagenette,transfer,cassette player,chain saw,2
+imagenette,transfer,chain saw,French horn,2
+imagenette,transfer,gas pump,garbage truck,2
+imagenette,transfer,gas pump,parachute,2
+imagenette,transfer,French horn,cassette player,1
+imagenette,transfer,French horn,chain saw,1
+imagenette,transfer,French horn,tench,1
+imagenette,transfer,cassette player,garbage truck,1
+imagenette,transfer,cassette player,gas pump,1
+imagenette,transfer,chain saw,garbage truck,1
+imagenette,transfer,church,cassette player,1
+imagenette,transfer,church,golf ball,1
+imagenette,transfer,garbage truck,cassette player,1
+imagenette,transfer,garbage truck,gas pump,1
+imagenette,transfer,garbage truck,parachute,1
+imagenette,transfer,golf ball,English springer,1
+imagenette,transfer,parachute,French horn,1
+imagenette,transfer,parachute,chain saw,1
+imagenette,transfer,parachute,church,1
+imagenette,transfer,parachute,tench,1

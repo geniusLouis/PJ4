@@ -1,0 +1,9 @@
+dataset,category,sample_id,y_true,hsv,sift,scratch,transfer
+food101,两种深度都正确，两种传统都错误,sushi/1032052,sushi,tacos,waffles,sushi,sushi
+food101,仅 SIFT 正确,sushi/1230335,sushi,takoyaki,sushi,tuna_tartare,tuna_tartare
+food101,仅迁移正确,sushi/1130590,sushi,tacos,takoyaki,tacos,sushi
+food101,四种方法都错误,sushi/110811,sushi,tiramisu,tuna_tartare,waffles,waffles
+imagenette,两种深度都正确，两种传统都错误,n01440764/ILSVRC2012_val_00009111.JPEG,tench,English springer,gas pump,tench,tench
+imagenette,仅 SIFT 正确,n03425413/n03425413_14891.JPEG,gas pump,cassette player,gas pump,cassette player,cassette player
+imagenette,仅迁移正确,n01440764/ILSVRC2012_val_00021740.JPEG,tench,garbage truck,golf ball,golf ball,tench
+imagenette,四种方法都错误,n02979186/n02979186_13510.JPEG,cassette player,French horn,English springer,English springer,French horn

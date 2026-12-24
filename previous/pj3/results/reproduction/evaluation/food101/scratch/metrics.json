@@ -1,0 +1,12 @@
+{
+  "n": 1500,
+  "correct": 1115,
+  "errors": 385,
+  "accuracy": 0.7433333333333333,
+  "macro_f1": 0.7434835325687125,
+  "most_confused": [
+    "takoyaki",
+    "tacos",
+    38
+  ]
+}

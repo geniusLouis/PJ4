@@ -1,0 +1,13 @@
+{
+  "python": "3.12.16",
+  "torch": "2.8.0+cpu",
+  "torchvision": "0.23.0+cpu",
+  "device": "cpu",
+  "precision": "FP32",
+  "batch_size": 32,
+  "workers": 0,
+  "threads": 8,
+  "checkpoint_sha256": "141219889ecab12d37fbd9372ffa1d94ed9ea2d6da2094e98dbd1f621fa1b57f",
+  "seconds_including_export": 57.6187854000018,
+  "predictions_sha256": "d36261f155ecb161c23aec472403c11b9b0ea37cca06f93e5a5ce0891dcce930"
+}

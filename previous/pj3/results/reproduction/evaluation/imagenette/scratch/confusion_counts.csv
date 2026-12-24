@@ -1,0 +1,11 @@
+actual,tench,English springer,cassette player,chain saw,church,French horn,garbage truck,gas pump,golf ball,parachute
+tench,325,7,7,21,2,4,1,0,18,2
+English springer,5,352,2,16,2,3,2,0,9,4
+cassette player,1,1,305,6,3,5,9,17,6,4
+chain saw,11,17,23,259,4,22,12,10,18,10
+church,1,0,3,5,350,10,3,16,12,9
+French horn,3,5,11,23,17,310,2,13,7,3
+garbage truck,0,1,15,18,9,7,313,19,4,3
+gas pump,2,0,32,17,14,11,16,313,10,4
+golf ball,6,9,4,14,6,6,3,2,334,15
+parachute,4,3,2,20,5,2,3,5,25,321

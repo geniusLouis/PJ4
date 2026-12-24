@@ -1,0 +1,12 @@
+{
+  "n": 3925,
+  "correct": 2319,
+  "errors": 1606,
+  "accuracy": 0.590828025477707,
+  "macro_f1": 0.5870725369078204,
+  "most_confused": [
+    "church",
+    "French horn",
+    64
+  ]
+}

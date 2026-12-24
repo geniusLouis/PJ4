@@ -1,0 +1,64 @@
+{
+  "food101": {
+    "decoded": 1500,
+    "unique_ids": 1500,
+    "pj2_order_labels_paths_match": true,
+    "support": {
+      "sushi": 250,
+      "tacos": 250,
+      "takoyaki": 250,
+      "tiramisu": 250,
+      "tuna_tartare": 250,
+      "waffles": 250
+    },
+    "models": {
+      "scratch": {
+        "best_epoch": 10,
+        "split_match": true,
+        "val_macro_f1": 0.6654264017815371,
+        "expected_sha256": "d98a3160928f4ef0f8b1b4336541b62c41a5b2081fc463dc190afc88056fc050",
+        "checkpoint": "missing"
+      },
+      "transfer": {
+        "best_epoch": 9,
+        "split_match": true,
+        "val_macro_f1": 0.8229691787372992,
+        "expected_sha256": "4f913891340d382c90fa2b9b43aa7e79bfd263e78d81f40dfd89e9786433e65e",
+        "checkpoint": "missing"
+      }
+    }
+  },
+  "imagenette": {
+    "decoded": 3925,
+    "unique_ids": 3925,
+    "pj2_order_labels_paths_match": true,
+    "support": {
+      "tench": 387,
+      "English springer": 395,
+      "cassette player": 357,
+      "chain saw": 386,
+      "church": 409,
+      "French horn": 394,
+      "garbage truck": 389,
+      "gas pump": 419,
+      "golf ball": 399,
+      "parachute": 390
+    },
+    "models": {
+      "scratch": {
+        "best_epoch": 10,
+        "split_match": true,
+        "val_macro_f1": 0.8237062783533139,
+        "expected_sha256": "d8d8235c09ae9d22a7aa60fa38e7552cbb7f1f20b5444fafd40038e44363eaa0",
+        "checkpoint": "missing"
+      },
+      "transfer": {
+        "best_epoch": 7,
+        "split_match": true,
+        "val_macro_f1": 0.9885105888008349,
+        "expected_sha256": "d77e7a4481584f9d58cefc6578966bf7577abf5176265cde55d3174c47d6515b",
+        "checkpoint": "missing"
+      }
+    }
+  }
+}

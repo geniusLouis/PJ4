@@ -1,0 +1,94 @@
+{
+  "food101": {
+    "n": 1500,
+    "labels": [
+      "sushi",
+      "tacos",
+      "takoyaki",
+      "tiramisu",
+      "tuna_tartare",
+      "waffles"
+    ],
+    "published_verified": true,
+    "metrics": {
+      "hsv": {
+        "n": 1500,
+        "correct": 553,
+        "accuracy": 0.36866666666666664,
+        "macro_f1": 0.3655063472868351
+      },
+      "sift": {
+        "n": 1500,
+        "correct": 655,
+        "accuracy": 0.43666666666666665,
+        "macro_f1": 0.4352276708188912
+      },
+      "scratch": {
+        "n": 1500,
+        "correct": 1115,
+        "accuracy": 0.7433333333333333,
+        "macro_f1": 0.7434835325687125
+      },
+      "transfer": {
+        "n": 1500,
+        "correct": 1305,
+        "accuracy": 0.87,
+        "macro_f1": 0.8700693821164166
+      }
+    },
+    "cases": {
+      "deep_both_correct_traditional_both_wrong": 301,
+      "sift_only_correct": 25,
+      "transfer_only_correct": 136,
+      "all_wrong": 66
+    }
+  },
+  "imagenette": {
+    "n": 3925,
+    "labels": [
+      "tench",
+      "English springer",
+      "cassette player",
+      "chain saw",
+      "church",
+      "French horn",
+      "garbage truck",
+      "gas pump",
+      "golf ball",
+      "parachute"
+    ],
+    "published_verified": true,
+    "metrics": {
+      "hsv": {
+        "n": 3925,
+        "correct": 1544,
+        "accuracy": 0.39337579617834395,
+        "macro_f1": 0.37919096527429685
+      },
+      "sift": {
+        "n": 3925,
+        "correct": 1769,
+        "accuracy": 0.45070063694267515,
+        "macro_f1": 0.43286905064583336
+      },
+      "scratch": {
+        "n": 3925,
+        "correct": 3182,
+        "accuracy": 0.8107006369426751,
+        "macro_f1": 0.8111672220751063
+      },
+      "transfer": {
+        "n": 3925,
+        "correct": 3879,
+        "accuracy": 0.98828025477707,
+        "macro_f1": 0.9881690146180627
+      }
+    },
+    "cases": {
+      "deep_both_correct_traditional_both_wrong": 991,
+      "sift_only_correct": 2,
+      "transfer_only_correct": 404,
+      "all_wrong": 31
+    }
+  }
+}

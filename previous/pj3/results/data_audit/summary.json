@@ -1,0 +1,194 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "pillow": "13.0.0",
+    "system": "Darwin",
+    "architecture": "arm64"
+  },
+  "batch_size": 32,
+  "loader_seed": 42,
+  "num_workers": 0,
+  "transform": {
+    "output_size": 224,
+    "eval_resize_short_side": 256,
+    "train_crop_area_fraction": [
+      0.72,
+      1.0
+    ],
+    "train_crop_aspect_ratio": [
+      0.75,
+      1.3333333333333333
+    ],
+    "train_horizontal_flip_probability": 0.5,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "datasets": {
+    "food101": {
+      "classes": [
+        "sushi",
+        "tacos",
+        "takoyaki",
+        "tiramisu",
+        "tuna_tartare",
+        "waffles"
+      ],
+      "official_test_rows_match_pj2": true,
+      "train_val_union_matches_pj2": true,
+      "decoded_images": 6000,
+      "cross_split_pixel_duplicate_groups": 1,
+      "splits": {
+        "train": {
+          "count": 3828,
+          "short_side_min": 210,
+          "short_side_median": 512.0,
+          "short_side_max": 512,
+          "first_batch_shape": [
+            32,
+            3,
+            224,
+            224
+          ],
+          "image_dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "loader_batches": 120,
+          "first_batch_labels_match_manifest": true,
+          "manifest_order_preserved": false,
+          "repeat_first_sample_identical": false,
+          "first_manifest_sample": "sushi/100332",
+          "first_manifest_label_id": 0
+        },
+        "val": {
+          "count": 672,
+          "short_side_min": 287,
+          "short_side_median": 512.0,
+          "short_side_max": 512,
+          "first_batch_shape": [
+            32,
+            3,
+            224,
+            224
+          ],
+          "image_dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "loader_batches": 21,
+          "first_batch_labels_match_manifest": true,
+          "manifest_order_preserved": true,
+          "repeat_first_sample_identical": true,
+          "first_manifest_sample": "sushi/1025041",
+          "first_manifest_label_id": 0
+        },
+        "test": {
+          "count": 1500,
+          "short_side_min": 271,
+          "short_side_median": 512.0,
+          "short_side_max": 512,
+          "first_batch_shape": [
+            32,
+            3,
+            224,
+            224
+          ],
+          "image_dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "loader_batches": 47,
+          "first_batch_labels_match_manifest": true,
+          "manifest_order_preserved": true,
+          "repeat_first_sample_identical": true,
+          "first_manifest_sample": "sushi/101625",
+          "first_manifest_label_id": 0
+        }
+      }
+    },
+    "imagenette": {
+      "classes": [
+        "tench",
+        "English springer",
+        "cassette player",
+        "chain saw",
+        "church",
+        "French horn",
+        "garbage truck",
+        "gas pump",
+        "golf ball",
+        "parachute"
+      ],
+      "official_test_rows_match_pj2": true,
+      "train_val_union_matches_pj2": true,
+      "decoded_images": 13394,
+      "cross_split_pixel_duplicate_groups": 0,
+      "splits": {
+        "train": {
+          "count": 8049,
+          "short_side_min": 320,
+          "short_side_median": 320,
+          "short_side_max": 320,
+          "first_batch_shape": [
+            32,
+            3,
+            224,
+            224
+          ],
+          "image_dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "loader_batches": 252,
+          "first_batch_labels_match_manifest": true,
+          "manifest_order_preserved": false,
+          "repeat_first_sample_identical": false,
+          "first_manifest_sample": "n01440764/ILSVRC2012_val_00000293.JPEG",
+          "first_manifest_label_id": 0
+        },
+        "val": {
+          "count": 1420,
+          "short_side_min": 320,
+          "short_side_median": 320.0,
+          "short_side_max": 320,
+          "first_batch_shape": [
+            32,
+            3,
+            224,
+            224
+          ],
+          "image_dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "loader_batches": 45,
+          "first_batch_labels_match_manifest": true,
+          "manifest_order_preserved": true,
+          "repeat_first_sample_identical": true,
+          "first_manifest_sample": "n01440764/ILSVRC2012_val_00002138.JPEG",
+          "first_manifest_label_id": 0
+        },
+        "test": {
+          "count": 3925,
+          "short_side_min": 320,
+          "short_side_median": 320,
+          "short_side_max": 320,
+          "first_batch_shape": [
+            32,
+            3,
+            224,
+            224
+          ],
+          "image_dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "loader_batches": 123,
+          "first_batch_labels_match_manifest": true,
+          "manifest_order_preserved": true,
+          "repeat_first_sample_identical": true,
+          "first_manifest_sample": "n01440764/ILSVRC2012_val_00009111.JPEG",
+          "first_manifest_label_id": 0
+        }
+      }
+    }
+  }
+}

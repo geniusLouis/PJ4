@@ -1,0 +1,12 @@
+{
+  "n": 1500,
+  "correct": 648,
+  "errors": 852,
+  "accuracy": 0.432,
+  "macro_f1": 0.4329336558102182,
+  "most_confused": [
+    "sushi",
+    "tacos",
+    52
+  ]
+}

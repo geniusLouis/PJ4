@@ -1,0 +1,62 @@
+{
+  "dataset": "imagenette",
+  "class_names": [
+    "tench",
+    "English springer",
+    "cassette player",
+    "chain saw",
+    "church",
+    "French horn",
+    "garbage truck",
+    "gas pump",
+    "golf ball",
+    "parachute"
+  ],
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 64,
+  "num_workers": {
+    "train": 4,
+    "val": 2
+  },
+  "samples": {
+    "train": 8049,
+    "val": 1420
+  },
+  "model": "ResNet-18",
+  "pretrained": false,
+  "freeze_backbone": false,
+  "parameters": {
+    "total": 11181642,
+    "trainable": 11181642,
+    "frozen": 0
+  },
+  "loss": "CrossEntropyLoss",
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 1e-05,
+  "precision": "FP32",
+  "device": "cpu",
+  "hardware": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "python": "3.12.16",
+  "torch": "2.8.0+cpu",
+  "torchvision": "0.23.0+cpu",
+  "cuda": null,
+  "split_sha256": "93892845ae828e6351e397671165dd367418438524dc63e7daff880dc2381299",
+  "checkpoint": "runs/imagenette_scratch_best.pt",
+  "selection": "max val_macro_f1, earliest tie",
+  "best": {
+    "epoch": 10,
+    "lr": 3.4227024433899005e-05,
+    "train_loss": 0.39718015606558266,
+    "train_accuracy": 0.8726549881972916,
+    "train_macro_f1": 0.8713979468033173,
+    "val_loss": 0.5504722917583627,
+    "val_accuracy": 0.8176056338028169,
+    "val_macro_f1": 0.8166685636531318,
+    "seconds": 268.1957098999992
+  },
+  "checkpoint_sha256": "141219889ecab12d37fbd9372ffa1d94ed9ea2d6da2094e98dbd1f621fa1b57f"
+}

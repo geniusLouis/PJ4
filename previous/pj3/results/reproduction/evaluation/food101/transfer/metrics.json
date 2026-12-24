@@ -1,0 +1,12 @@
+{
+  "n": 1500,
+  "correct": 1305,
+  "errors": 195,
+  "accuracy": 0.87,
+  "macro_f1": 0.8700693821164166,
+  "most_confused": [
+    "tuna_tartare",
+    "tacos",
+    19
+  ]
+}

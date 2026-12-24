@@ -1,0 +1,90 @@
+{
+  "dataset": "food101",
+  "class_names": [
+    "sushi",
+    "tacos",
+    "takoyaki",
+    "tiramisu",
+    "tuna_tartare",
+    "waffles"
+  ],
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 64,
+  "num_workers": {
+    "train": 4,
+    "val": 2
+  },
+  "samples": {
+    "train": 3828,
+    "val": 672
+  },
+  "model": "ResNet-18",
+  "weights": "IMAGENET1K_V1",
+  "pretrained": true,
+  "freeze_backbone": true,
+  "parameters": {
+    "total": 11179590,
+    "trainable": 3078,
+    "frozen": 11176512
+  },
+  "loss": "CrossEntropyLoss",
+  "optimizer": "AdamW",
+  "optimizer_param_count": 3078,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 1e-05,
+  "precision": "FP32",
+  "device": "cpu",
+  "threads": 8,
+  "hardware": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "python": "3.12.16",
+  "torch": "2.8.0+cpu",
+  "torchvision": "0.23.0+cpu",
+  "cuda": null,
+  "split_sha256": "54bced9a90f8dade13f3c6b92f7f82f2ad360b3e29dabd9d2a69e460f478b95b",
+  "checkpoint": "runs/food101_transfer_best.pt",
+  "selection": "max val_macro_f1, earliest tie",
+  "best": {
+    "epoch": 9,
+    "lr": 0.00010453658778440107,
+    "train_loss": 0.5255941711872224,
+    "train_accuracy": 0.8369905956112853,
+    "train_macro_f1": 0.836880345718531,
+    "val_loss": 0.5236335027785528,
+    "val_accuracy": 0.8229166666666666,
+    "val_macro_f1": 0.8229691787372992,
+    "seconds": 55.85731999995187
+  },
+  "integrity_check": {
+    "status": "passed",
+    "pre_train_check": {
+      "backbone_training_mode": false,
+      "head_training_mode": true,
+      "batchnorm_layers": 20,
+      "batchnorm_layers_in_eval": 20,
+      "backbone_param_tensors_total": 60,
+      "backbone_param_tensors_with_grad": 0,
+      "backbone_param_tensors_changed": 0,
+      "backbone_buffers_total": 60,
+      "backbone_buffers_changed": 0,
+      "head_weight_and_bias_changed": false
+    },
+    "post_train_check": {
+      "backbone_training_mode": false,
+      "head_training_mode": true,
+      "batchnorm_layers": 20,
+      "batchnorm_layers_in_eval": 20,
+      "backbone_param_tensors_total": 60,
+      "backbone_param_tensors_with_grad": 0,
+      "backbone_param_tensors_changed": 0,
+      "backbone_buffers_total": 60,
+      "backbone_buffers_changed": 0,
+      "head_weight_and_bias_changed": true
+    },
+    "epoch_checks_passed": 10,
+    "offline_reload_strict_ok": true
+  },
+  "checkpoint_sha256": "f12b93857eda838937acb0fe5837c839c8ecb38670fc91389e980fdccbdb14f6"
+}

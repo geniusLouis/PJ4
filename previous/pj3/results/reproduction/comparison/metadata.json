@@ -1,0 +1,17 @@
+{
+  "base": "results/reproduction",
+  "output": "results/reproduction/comparison",
+  "method_order": [
+    "hsv",
+    "sift",
+    "scratch",
+    "transfer"
+  ],
+  "input_sha256": {
+    "results/reproduction/evaluation/summary.csv": "342ad86a83f3442bed17126e8634edc76e650ae9bd9492d73edf7c5a837b437e",
+    "results/reproduction/evaluation/food101_paired.csv": "e9766ab3d6a88a8794f450044ecfe72c3b39b809570802aa8658c630b2b67d4c",
+    "results/reproduction/evaluation/imagenette_paired.csv": "03694dc0d602cb9a33b8037d8d63057402854568f3431eee31ce442eb37699c5",
+    "results/pj2/global_summary.csv": "2c8deca7eea80116b91d0634ee21f2480b7b5edcebe2ef38e6338752ea65e5c5",
+    "results/pj2/local_summary.csv": "9ec187bda30c51f1f0a56a2816bbdb64da18a49f393beaba87a6d22630e96d05"
+  }
+}

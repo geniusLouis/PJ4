@@ -1,0 +1,12 @@
+{
+  "n": 3925,
+  "correct": 3182,
+  "errors": 743,
+  "accuracy": 0.8107006369426751,
+  "macro_f1": 0.8111672220751063,
+  "most_confused": [
+    "gas pump",
+    "cassette player",
+    32
+  ]
+}

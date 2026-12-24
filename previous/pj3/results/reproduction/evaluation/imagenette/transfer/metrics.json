@@ -1,0 +1,12 @@
+{
+  "n": 3925,
+  "correct": 3879,
+  "errors": 46,
+  "accuracy": 0.98828025477707,
+  "macro_f1": 0.988169014618063,
+  "most_confused": [
+    "chain saw",
+    "cassette player",
+    4
+  ]
+}

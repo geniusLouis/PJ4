@@ -1,0 +1,58 @@
+{
+  "dataset": "food101",
+  "class_names": [
+    "sushi",
+    "tacos",
+    "takoyaki",
+    "tiramisu",
+    "tuna_tartare",
+    "waffles"
+  ],
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 64,
+  "num_workers": {
+    "train": 4,
+    "val": 2
+  },
+  "samples": {
+    "train": 3828,
+    "val": 672
+  },
+  "model": "ResNet-18",
+  "pretrained": false,
+  "freeze_backbone": false,
+  "parameters": {
+    "total": 11179590,
+    "trainable": 11179590,
+    "frozen": 0
+  },
+  "loss": "CrossEntropyLoss",
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 1e-05,
+  "precision": "FP32",
+  "device": "cpu",
+  "hardware": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "python": "3.12.16",
+  "torch": "2.8.0+cpu",
+  "torchvision": "0.23.0+cpu",
+  "cuda": null,
+  "split_sha256": "54bced9a90f8dade13f3c6b92f7f82f2ad360b3e29dabd9d2a69e460f478b95b",
+  "checkpoint": "runs/food101_scratch_best.pt",
+  "selection": "max val_macro_f1, earliest tie",
+  "best": {
+    "epoch": 10,
+    "lr": 3.4227024433899005e-05,
+    "train_loss": 0.7251658982742294,
+    "train_accuracy": 0.7405956112852664,
+    "train_macro_f1": 0.7400052408479989,
+    "val_loss": 0.8401758103143602,
+    "val_accuracy": 0.6726190476190477,
+    "val_macro_f1": 0.6730122383439531,
+    "seconds": 134.61554880003678
+  },
+  "checkpoint_sha256": "f3d7969809340ac1209286e0fb18a38695a70a5fabcfc1be3cdbfe5905107e58"
+}

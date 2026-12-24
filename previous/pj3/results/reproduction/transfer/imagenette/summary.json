@@ -1,0 +1,94 @@
+{
+  "dataset": "imagenette",
+  "class_names": [
+    "tench",
+    "English springer",
+    "cassette player",
+    "chain saw",
+    "church",
+    "French horn",
+    "garbage truck",
+    "gas pump",
+    "golf ball",
+    "parachute"
+  ],
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 64,
+  "num_workers": {
+    "train": 4,
+    "val": 2
+  },
+  "samples": {
+    "train": 8049,
+    "val": 1420
+  },
+  "model": "ResNet-18",
+  "weights": "IMAGENET1K_V1",
+  "pretrained": true,
+  "freeze_backbone": true,
+  "parameters": {
+    "total": 11181642,
+    "trainable": 5130,
+    "frozen": 11176512
+  },
+  "loss": "CrossEntropyLoss",
+  "optimizer": "AdamW",
+  "optimizer_param_count": 5130,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 1e-05,
+  "precision": "FP32",
+  "device": "cpu",
+  "threads": 8,
+  "hardware": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "python": "3.12.16",
+  "torch": "2.8.0+cpu",
+  "torchvision": "0.23.0+cpu",
+  "cuda": null,
+  "split_sha256": "93892845ae828e6351e397671165dd367418438524dc63e7daff880dc2381299",
+  "checkpoint": "runs/imagenette_transfer_best.pt",
+  "selection": "max val_macro_f1, earliest tie",
+  "best": {
+    "epoch": 7,
+    "lr": 0.0003520365877844011,
+    "train_loss": 0.039942986536565105,
+    "train_accuracy": 0.9915517455584545,
+    "train_macro_f1": 0.991435416566935,
+    "val_loss": 0.049502461393114545,
+    "val_accuracy": 0.9887323943661972,
+    "val_macro_f1": 0.9885105888008349,
+    "seconds": 115.80246520001674
+  },
+  "integrity_check": {
+    "status": "passed",
+    "pre_train_check": {
+      "backbone_training_mode": false,
+      "head_training_mode": true,
+      "batchnorm_layers": 20,
+      "batchnorm_layers_in_eval": 20,
+      "backbone_param_tensors_total": 60,
+      "backbone_param_tensors_with_grad": 0,
+      "backbone_param_tensors_changed": 0,
+      "backbone_buffers_total": 60,
+      "backbone_buffers_changed": 0,
+      "head_weight_and_bias_changed": false
+    },
+    "post_train_check": {
+      "backbone_training_mode": false,
+      "head_training_mode": true,
+      "batchnorm_layers": 20,
+      "batchnorm_layers_in_eval": 20,
+      "backbone_param_tensors_total": 60,
+      "backbone_param_tensors_with_grad": 0,
+      "backbone_param_tensors_changed": 0,
+      "backbone_buffers_total": 60,
+      "backbone_buffers_changed": 0,
+      "head_weight_and_bias_changed": true
+    },
+    "epoch_checks_passed": 10,
+    "offline_reload_strict_ok": true
+  },
+  "checkpoint_sha256": "d63bd7a88d19c0dc2021433e5ece8e33ce24d16a9b62ff5343bf50926265af67"
+}

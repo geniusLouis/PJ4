@@ -1,0 +1,62 @@
+{
+  "dataset": "imagenette",
+  "class_names": [
+    "tench",
+    "English springer",
+    "cassette player",
+    "chain saw",
+    "church",
+    "French horn",
+    "garbage truck",
+    "gas pump",
+    "golf ball",
+    "parachute"
+  ],
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 64,
+  "num_workers": {
+    "train": 4,
+    "val": 2
+  },
+  "samples": {
+    "train": 8049,
+    "val": 1420
+  },
+  "model": "ResNet-18",
+  "pretrained": false,
+  "freeze_backbone": false,
+  "parameters": {
+    "total": 11181642,
+    "trainable": 11181642,
+    "frozen": 0
+  },
+  "loss": "CrossEntropyLoss",
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 1e-05,
+  "precision": "BF16 autocast",
+  "device": "cuda",
+  "hardware": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "python": "3.9.25",
+  "torch": "2.8.0+cu128",
+  "torchvision": "0.23.0+cu128",
+  "cuda": "12.8",
+  "split_sha256": "93892845ae828e6351e397671165dd367418438524dc63e7daff880dc2381299",
+  "checkpoint": "runs/imagenette_scratch_best.pt",
+  "selection": "max val_macro_f1, earliest tie",
+  "best": {
+    "epoch": 10,
+    "lr": 3.4227024433899005e-05,
+    "train_loss": 0.40454771895188846,
+    "train_accuracy": 0.8722822710895763,
+    "train_macro_f1": 0.8712416985101704,
+    "val_loss": 0.5454808624697404,
+    "val_accuracy": 0.8246478873239437,
+    "val_macro_f1": 0.8237062783533139,
+    "seconds": 7.710858300000012
+  },
+  "checkpoint_sha256": "d8d8235c09ae9d22a7aa60fa38e7552cbb7f1f20b5444fafd40038e44363eaa0"
+}

@@ -1,0 +1,3 @@
+dataset,pixel_sha256,sample_id,split,path,label
+food101,b8f2f14525cedb9dd95e098a2ddacd8e080657418f446fbb66ba82774746a382,waffles/961486,train,food-101-coursework-6classes/images/waffles/961486.jpg,waffles
+food101,b8f2f14525cedb9dd95e098a2ddacd8e080657418f446fbb66ba82774746a382,waffles/899285,test,food-101-coursework-6classes/images/waffles/899285.jpg,waffles

@@ -1,0 +1,5 @@
+dataset,split,method,n,width,zero_rows,sha256
+food101,test,hsv,1500,1024,0,5bb26f25dfc29cdbba7645d746221e397fac7ba9a35a934de39b2e5b3f212b88
+food101,test,bovw,1500,256,0,8b2b65c30f1026c28b8d1dc53f1693e20acd63d985a895ee5c360fdfc75f8332
+imagenette,test,hsv,3925,1024,0,9ebf6410d5524e9f0fbd4e71ef130507b4f114f64c4d806b9781b02182ad41aa
+imagenette,test,bovw,3925,256,0,6a187a7946ebe6847a95e029da6f9d555408adec3f627e7c5dbeaaf82e9bcf0e

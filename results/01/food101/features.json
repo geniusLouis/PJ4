@@ -1,0 +1,33 @@
+{
+  "dataset": "food101",
+  "source": "PJ2 per-image extraction; PJ4 train-only vocabulary",
+  "seed": 42,
+  "workers": 6,
+  "cv2": "4.13.0",
+  "bins": [
+    16,
+    8,
+    8
+  ],
+  "cap": 128,
+  "used": 767353,
+  "sampled": 100000,
+  "kmeans": {
+    "batch_size": 4096,
+    "n_init": 3,
+    "max_iter": 100,
+    "max_no_improvement": 10
+  },
+  "centers": 256,
+  "norm": "l1",
+  "train_images": 3828,
+  "dictionary_sha256": "1ecb6f6e9b17f1db0dca9cfd86eac032cea4f20c7e158a5d1fcf22ac77923c38",
+  "manifest_sha256": "53177f8f08f008530a0d577c7262d5ae0cb5314d2d144b0db4c2e56a0326e5e9",
+  "sift_seconds": 45.8700233749114,
+  "hsv_seconds": 6.980791374808177,
+  "vocabulary_seconds": 22.835790834156796,
+  "encode_and_save_seconds": 1.0228222089353949,
+  "empty_ids": [
+    "tacos/1505262"
+  ]
+}

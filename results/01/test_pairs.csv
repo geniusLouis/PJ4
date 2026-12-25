@@ -1,0 +1,3 @@
+dataset,split,n,both,hsv_only,bovw_only,neither,either_accuracy
+food101,test,1500,241,302,387,570,0.62
+imagenette,test,3925,820,712,937,1456,0.6290445859872611

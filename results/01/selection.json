@@ -1,0 +1,54 @@
+{
+  "models": {
+    "food101/hsv": {
+      "C": 1.0,
+      "model_sha256": "d2d1b0dac2d8eeedb0fc81bf010f373c88ca647971c3d01d2f1160de9c822696",
+      "split_sha256": "53177f8f08f008530a0d577c7262d5ae0cb5314d2d144b0db4c2e56a0326e5e9",
+      "train_sha256": "2ecf49cbc873d62ffab7b6c5eedb0f766328fd7aff8487486cf7369c025d3886",
+      "val_sha256": "b99d3033b187964ec6cb0d595418e32653b9df228415225469077c81f2d7f499"
+    },
+    "food101/bovw": {
+      "C": 1.0,
+      "model_sha256": "e118f328868be77b962a0bf78f76423f0d10dad4f69906e6a41e40a69728bbb8",
+      "split_sha256": "53177f8f08f008530a0d577c7262d5ae0cb5314d2d144b0db4c2e56a0326e5e9",
+      "train_sha256": "bdd8d9cc4a41aad24077a2285a1d7002692baa468a53be2a2cf222d9bec174b4",
+      "val_sha256": "d54c29eb798f25dd39ec66d4a9a444e8b5198ee4ad37f6cd2a4b661a53ec54c2"
+    },
+    "imagenette/hsv": {
+      "C": 10.0,
+      "model_sha256": "de833267c29d986e8a091f2dba5ada4f4116d70144325f5d46f7f17ec30faf54",
+      "split_sha256": "f70103cb97016a656998d6118c540a198ebe9f67f9d14aa40541e17ceeaedea2",
+      "train_sha256": "edcb6ae053874c8d3ade26686ac517fced3ccfc83ad3531744800bc86a8bb19e",
+      "val_sha256": "057d6fdf1f27fa8c8df6da4f591731b65702e50decbf269327939fbd4611f031"
+    },
+    "imagenette/bovw": {
+      "C": 0.1,
+      "model_sha256": "238a3c9fefd189265a69e10bf5eae9303dea636127610b54ad8e8b04cac7ca78",
+      "split_sha256": "f70103cb97016a656998d6118c540a198ebe9f67f9d14aa40541e17ceeaedea2",
+      "train_sha256": "8f954a73e27c4efbe55803dec8aa760f401b581fa37d35b9a61fb7a2ef452dcc",
+      "val_sha256": "2aff041672456ee642caff1709e5ee246e154fcd39bc9c5198c2ce47242ebb6d"
+    }
+  },
+  "criterion": "max validation macro-F1, then smaller C",
+  "candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "settings": {
+    "dual": "auto",
+    "loss": "squared_hinge",
+    "penalty": "l2",
+    "multi_class": "ovr",
+    "tol": 0.0001,
+    "max_iter": 10000,
+    "fit_intercept": true,
+    "random_state": 42
+  },
+  "python": "3.12.14",
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "sklearn": "1.9.1",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1"
+}

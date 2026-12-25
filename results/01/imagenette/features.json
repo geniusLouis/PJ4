@@ -1,0 +1,33 @@
+{
+  "dataset": "imagenette",
+  "source": "PJ2 per-image extraction; PJ4 train-only vocabulary",
+  "seed": 42,
+  "workers": 6,
+  "cv2": "4.13.0",
+  "bins": [
+    16,
+    8,
+    8
+  ],
+  "cap": 128,
+  "used": 1693378,
+  "sampled": 100000,
+  "kmeans": {
+    "batch_size": 4096,
+    "n_init": 3,
+    "max_iter": 100,
+    "max_no_improvement": 10
+  },
+  "centers": 256,
+  "norm": "l2",
+  "train_images": 8049,
+  "dictionary_sha256": "6f6e03d965baea96edd8bd58eeb8f432c26aaef61aa6e72a135cda9fb472b28a",
+  "manifest_sha256": "f70103cb97016a656998d6118c540a198ebe9f67f9d14aa40541e17ceeaedea2",
+  "sift_seconds": 68.24195291707292,
+  "hsv_seconds": 10.006550583988428,
+  "vocabulary_seconds": 0.9955085830297321,
+  "encode_and_save_seconds": 1.714848083909601,
+  "empty_ids": [
+    "n03888257/n03888257_4117.JPEG"
+  ]
+}

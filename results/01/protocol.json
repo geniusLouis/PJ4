@@ -1,0 +1,32 @@
+{
+  "food101": {
+    "decoded": 6000,
+    "unique_ids": 6000,
+    "unique_paths": 6000,
+    "cross_split_pixel_groups": 1,
+    "split_counts": {
+      "train": 3828,
+      "val": 672,
+      "test": 1500
+    },
+    "test_order_matches_pj2": true,
+    "labels_match_pj2_pj3": true,
+    "split_sha256": "53177f8f08f008530a0d577c7262d5ae0cb5314d2d144b0db4c2e56a0326e5e9",
+    "labels_sha256": "56c63bdb602695661149aaa768f735fa9e4b7343102e87e887c646975f417a72"
+  },
+  "imagenette": {
+    "decoded": 13394,
+    "unique_ids": 13394,
+    "unique_paths": 13394,
+    "cross_split_pixel_groups": 0,
+    "split_counts": {
+      "train": 8049,
+      "val": 1420,
+      "test": 3925
+    },
+    "test_order_matches_pj2": true,
+    "labels_match_pj2_pj3": true,
+    "split_sha256": "f70103cb97016a656998d6118c540a198ebe9f67f9d14aa40541e17ceeaedea2",
+    "labels_sha256": "b328da9fd7975cf70ab116819ed90a9614495e17a6a5341e03c741671f202fcd"
+  }
+}

@@ -1,0 +1,17 @@
+dataset,label_id,label,train,val,test
+food101,0,sushi,638,112,250
+food101,1,tacos,638,112,250
+food101,2,takoyaki,638,112,250
+food101,3,tiramisu,638,112,250
+food101,4,tuna_tartare,638,112,250
+food101,5,waffles,638,112,250
+imagenette,0,tench,819,144,387
+imagenette,1,English springer,812,143,395
+imagenette,2,cassette player,844,149,357
+imagenette,3,chain saw,729,129,386
+imagenette,4,church,800,141,409
+imagenette,5,French horn,813,143,394
+imagenette,6,garbage truck,817,144,389
+imagenette,7,gas pump,791,140,419
+imagenette,8,golf ball,808,143,399
+imagenette,9,parachute,816,144,390

@@ -1,0 +1,7 @@
+dataset,case,sample_id,split,path,label,hsv,bovw
+food101,HSV only,takoyaki/3032868,val,food-101-coursework-6classes/images/takoyaki/3032868.jpg,takoyaki,takoyaki,waffles
+food101,BoVW only,tiramisu/1209936,val,food-101-coursework-6classes/images/tiramisu/1209936.jpg,tiramisu,takoyaki,tiramisu
+food101,Both wrong,tiramisu/1866898,val,food-101-coursework-6classes/images/tiramisu/1866898.jpg,tiramisu,tacos,takoyaki
+imagenette,HSV only,n03028079/n03028079_27554.JPEG,val,imagenette2-320/train/n03028079/n03028079_27554.JPEG,church,church,gas pump
+imagenette,BoVW only,n03394916/n03394916_42413.JPEG,val,imagenette2-320/train/n03394916/n03394916_42413.JPEG,French horn,church,French horn
+imagenette,Both wrong,n03028079/n03028079_3786.JPEG,val,imagenette2-320/train/n03028079/n03028079_3786.JPEG,church,English springer,garbage truck

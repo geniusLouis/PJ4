@@ -1,0 +1,3 @@
+dataset,n,previous,current,changed,max_difference,changed_after_cap
+food101,6000,7366481,7366495,815,4,0
+imagenette,13394,11786479,11786458,1197,4,9

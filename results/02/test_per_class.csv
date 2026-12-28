@@ -1,0 +1,17 @@
+dataset,split,method,label,support,predicted,tp,f1
+food101,test,early,sushi,250,256,135,0.5335968379446641
+food101,test,early,tacos,250,276,129,0.49049429657794674
+food101,test,early,takoyaki,250,200,85,0.37777777777777777
+food101,test,early,tiramisu,250,272,149,0.5708812260536399
+food101,test,early,tuna_tartare,250,230,127,0.5291666666666667
+food101,test,early,waffles,250,266,139,0.5387596899224806
+imagenette,test,early,tench,387,465,252,0.5915492957746479
+imagenette,test,early,English springer,395,413,225,0.556930693069307
+imagenette,test,early,cassette player,357,435,250,0.6313131313131313
+imagenette,test,early,chain saw,386,221,93,0.30642504118616143
+imagenette,test,early,church,409,370,200,0.5134788189987163
+imagenette,test,early,French horn,394,417,234,0.5770653514180024
+imagenette,test,early,garbage truck,389,388,203,0.5225225225225225
+imagenette,test,early,gas pump,419,374,192,0.4842370744010088
+imagenette,test,early,golf ball,399,372,273,0.708171206225681
+imagenette,test,early,parachute,390,470,294,0.6837209302325581

@@ -1,0 +1,7 @@
+dataset,case,sample_id,path,truth,hsv,bovw,early
+food101,"Both wrong, corrected",tiramisu/1914210,food-101-coursework-6classes/images/tiramisu/1914210.jpg,tiramisu,sushi,tuna_tartare,tiramisu
+food101,"BoVW correct, fusion wrong",takoyaki/2824913,food-101-coursework-6classes/images/takoyaki/2824913.jpg,takoyaki,tuna_tartare,takoyaki,tuna_tartare
+food101,All three wrong,takoyaki/3812678,food-101-coursework-6classes/images/takoyaki/3812678.jpg,takoyaki,tacos,waffles,tacos
+imagenette,"Both wrong, corrected",n03028079/n03028079_5261.JPEG,imagenette2-320/val/n03028079/n03028079_5261.JPEG,church,French horn,English springer,church
+imagenette,"BoVW correct, fusion wrong",n03394916/n03394916_29311.JPEG,imagenette2-320/val/n03394916/n03394916_29311.JPEG,French horn,church,French horn,church
+imagenette,All three wrong,n03028079/n03028079_3000.JPEG,imagenette2-320/val/n03028079/n03028079_3000.JPEG,church,parachute,French horn,garbage truck

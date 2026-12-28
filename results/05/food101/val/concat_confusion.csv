@@ -1,0 +1,7 @@
+label,sushi,tacos,takoyaki,tiramisu,tuna_tartare,waffles
+sushi,93,2,7,1,8,1
+tacos,4,90,8,1,9,0
+takoyaki,4,4,100,1,2,1
+tiramisu,2,1,0,100,4,5
+tuna_tartare,6,11,1,3,87,4
+waffles,6,2,3,6,2,93

@@ -1,0 +1,7 @@
+sample_id,truth,original,fusion,change
+n01440764/n01440764_13739.JPEG,tench,chain saw,tench,fixed
+n02979186/n02979186_12419.JPEG,cassette player,cassette player,garbage truck,lost
+n03000684/n03000684_1466.JPEG,chain saw,chain saw,parachute,lost
+n03000684/n03000684_5997.JPEG,chain saw,tench,chain saw,fixed
+n03425413/n03425413_26983.JPEG,gas pump,chain saw,gas pump,fixed
+n03888257/n03888257_27975.JPEG,parachute,parachute,chain saw,lost

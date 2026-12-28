@@ -1,0 +1,36 @@
+sample_id,truth,original,fusion,change
+n02979186/ILSVRC2012_val_00035482.JPEG,cassette player,cassette player,chain saw,lost
+n02979186/n02979186_8861.JPEG,cassette player,cassette player,gas pump,lost
+n03000684/n03000684_12370.JPEG,chain saw,gas pump,chain saw,fixed
+n03000684/n03000684_14882.JPEG,chain saw,chain saw,garbage truck,lost
+n03000684/n03000684_16481.JPEG,chain saw,cassette player,chain saw,fixed
+n03000684/n03000684_35692.JPEG,chain saw,French horn,chain saw,fixed
+n03000684/n03000684_590.JPEG,chain saw,gas pump,chain saw,fixed
+n03028079/n03028079_10141.JPEG,church,church,parachute,lost
+n03028079/n03028079_41342.JPEG,church,church,French horn,lost
+n03028079/n03028079_83412.JPEG,church,church,gas pump,lost
+n03394916/n03394916_38471.JPEG,French horn,French horn,golf ball,lost
+n03394916/n03394916_40301.JPEG,French horn,French horn,chain saw,lost
+n03394916/n03394916_46670.JPEG,French horn,French horn,gas pump,lost
+n03394916/n03394916_47651.JPEG,French horn,French horn,chain saw,lost
+n03394916/n03394916_7000.JPEG,French horn,cassette player,French horn,fixed
+n03417042/n03417042_1492.JPEG,garbage truck,garbage truck,gas pump,lost
+n03417042/n03417042_3280.JPEG,garbage truck,cassette player,garbage truck,fixed
+n03417042/n03417042_441.JPEG,garbage truck,chain saw,garbage truck,fixed
+n03417042/n03417042_5371.JPEG,garbage truck,garbage truck,gas pump,lost
+n03425413/n03425413_12270.JPEG,gas pump,cassette player,gas pump,fixed
+n03425413/n03425413_14682.JPEG,gas pump,gas pump,chain saw,lost
+n03425413/n03425413_15340.JPEG,gas pump,chain saw,gas pump,fixed
+n03425413/n03425413_15601.JPEG,gas pump,gas pump,cassette player,lost
+n03425413/n03425413_19050.JPEG,gas pump,garbage truck,gas pump,fixed
+n03425413/n03425413_20122.JPEG,gas pump,gas pump,chain saw,lost
+n03425413/n03425413_20262.JPEG,gas pump,cassette player,gas pump,fixed
+n03425413/n03425413_251.JPEG,gas pump,garbage truck,gas pump,fixed
+n03445777/ILSVRC2012_val_00008161.JPEG,golf ball,parachute,golf ball,fixed
+n03445777/n03445777_10042.JPEG,golf ball,golf ball,French horn,lost
+n03445777/n03445777_10592.JPEG,golf ball,golf ball,tench,lost
+n03445777/n03445777_7212.JPEG,golf ball,parachute,golf ball,fixed
+n03445777/n03445777_8861.JPEG,golf ball,English springer,golf ball,fixed
+n03888257/n03888257_12212.JPEG,parachute,French horn,parachute,fixed
+n03888257/n03888257_13072.JPEG,parachute,parachute,golf ball,lost
+n03888257/n03888257_16991.JPEG,parachute,parachute,chain saw,lost

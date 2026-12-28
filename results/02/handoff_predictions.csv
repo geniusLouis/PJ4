@@ -1,0 +1,3 @@
+dataset,split,n,C,original_correct,handoff_correct,different_predictions
+food101,val,672,1.0,245,245,0
+imagenette,val,1420,10.0,576,573,5

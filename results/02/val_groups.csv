@@ -1,0 +1,9 @@
+dataset,split,group,n,early_correct,early_wrong,rate
+food101,val,both,108,103,5,0.9537037037037037
+food101,val,hsv_only,137,79,58,0.5766423357664233
+food101,val,bovw_only,170,111,59,0.6529411764705882
+food101,val,neither,257,35,222,0.13618677042801555
+imagenette,val,both,301,296,5,0.9833887043189369
+imagenette,val,hsv_only,275,171,104,0.6218181818181818
+imagenette,val,bovw_only,348,254,94,0.7298850574712644
+imagenette,val,neither,496,91,405,0.18346774193548387

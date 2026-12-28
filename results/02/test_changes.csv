@@ -1,0 +1,7 @@
+dataset,split,baseline,fixed,lost,net,delta_pp
+food101,test,hsv,342,121,221,14.733333333333333
+food101,test,bovw,271,135,136,9.066666666666666
+food101,test,coarse_fused,80,75,5,0.3333333333333333
+imagenette,test,hsv,939,255,684,17.426751592356688
+imagenette,test,bovw,711,252,459,11.694267515923567
+imagenette,test,coarse_fused,153,147,6,0.15286624203821655

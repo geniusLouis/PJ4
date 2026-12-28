@@ -1,0 +1,145 @@
+{
+  "criterion": "max val macro-F1, then smaller C, then scheme order",
+  "schemes": {
+    "direct": null,
+    "unit": null,
+    "a25": 0.25,
+    "a50": 0.5,
+    "a75": 0.75
+  },
+  "order": [
+    "direct",
+    "unit",
+    "a25",
+    "a50",
+    "a75"
+  ],
+  "C_values": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "settings": {
+    "dual": "auto",
+    "loss": "squared_hinge",
+    "penalty": "l2",
+    "multi_class": "ovr",
+    "tol": 0.0001,
+    "max_iter": 10000,
+    "fit_intercept": true,
+    "random_state": 42
+  },
+  "python": "3.12.14",
+  "sklearn": "1.9.1",
+  "numpy": "2.3.5",
+  "datasets": {
+    "food101": {
+      "inputs": {
+        "manifest": "53177f8f08f008530a0d577c7262d5ae0cb5314d2d144b0db4c2e56a0326e5e9",
+        "labels": "56c63bdb602695661149aaa768f735fa9e4b7343102e87e887c646975f417a72",
+        "train": {
+          "hsv": "2ecf49cbc873d62ffab7b6c5eedb0f766328fd7aff8487486cf7369c025d3886",
+          "bovw": "bdd8d9cc4a41aad24077a2285a1d7002692baa468a53be2a2cf222d9bec174b4",
+          "hsv_grid": "7e9529c03aa76d8940c1676b78820635be19d40ba41138274d29e22670a820dd"
+        },
+        "val": {
+          "hsv": "b99d3033b187964ec6cb0d595418e32653b9df228415225469077c81f2d7f499",
+          "bovw": "d54c29eb798f25dd39ec66d4a9a444e8b5198ee4ad37f6cd2a4b661a53ec54c2",
+          "hsv_grid": "346ce70ba5dae209d8257800e7fd91a82fd44b94c1e8bdb90bf7fdcf6bddcd85"
+        }
+      },
+      "models": {
+        "early": {
+          "C": 0.1,
+          "scheme": "a50",
+          "width": 1280,
+          "model_sha256": "070edd90829e17bc5500a3406ad5d56ac8ff84bab6d3b16c98e3f585c5ae81f7"
+        },
+        "coarse": {
+          "C": 0.1,
+          "scheme": null,
+          "width": 512,
+          "model_sha256": "3cb930ae79566ea582cf5e786abe3b19979f84a70415f8d3c98444d51acc3298"
+        },
+        "repeated": {
+          "C": 1.0,
+          "scheme": null,
+          "width": 2048,
+          "model_sha256": "5578beddc96f61946e03098956e4b8c2fcde99ac7e1c44c0cc41035838a7f1d8"
+        },
+        "grid": {
+          "C": 1.0,
+          "scheme": null,
+          "width": 2048,
+          "model_sha256": "079b59d1d239e569809474a55c60af128f08b961403819394b457597e461bb82"
+        },
+        "coarse_fused": {
+          "C": 0.1,
+          "scheme": "a50",
+          "width": 768,
+          "model_sha256": "cc8e561acba9cbc793b0b4797e4076d627e09d3d4e9fea27645ac1029d063fae"
+        },
+        "grid_fused": {
+          "C": 0.1,
+          "scheme": "a50",
+          "width": 2304,
+          "model_sha256": "8e1ed16842948ddf66bb3ce5a0e3e8fdfe2f7d8b0af112ae6750824edb50ef0a"
+        }
+      }
+    },
+    "imagenette": {
+      "inputs": {
+        "manifest": "f70103cb97016a656998d6118c540a198ebe9f67f9d14aa40541e17ceeaedea2",
+        "labels": "b328da9fd7975cf70ab116819ed90a9614495e17a6a5341e03c741671f202fcd",
+        "train": {
+          "hsv": "edcb6ae053874c8d3ade26686ac517fced3ccfc83ad3531744800bc86a8bb19e",
+          "bovw": "8f954a73e27c4efbe55803dec8aa760f401b581fa37d35b9a61fb7a2ef452dcc",
+          "hsv_grid": "0b126e8290ec605c8c82fdb785e11eea2794ab933e23de157762c6c6e1bd2f02"
+        },
+        "val": {
+          "hsv": "057d6fdf1f27fa8c8df6da4f591731b65702e50decbf269327939fbd4611f031",
+          "bovw": "2aff041672456ee642caff1709e5ee246e154fcd39bc9c5198c2ce47242ebb6d",
+          "hsv_grid": "6bfb20a286136addf5977cb731624b63969a87c58d76caf2ac3246006c4edcd0"
+        }
+      },
+      "models": {
+        "early": {
+          "C": 0.1,
+          "scheme": "unit",
+          "width": 1280,
+          "model_sha256": "28068933446ce0b78ee9e8aaccd93f3ce1f377bfde7b67d2c4a73b625a767c27"
+        },
+        "coarse": {
+          "C": 10.0,
+          "scheme": null,
+          "width": 512,
+          "model_sha256": "b83cf5cad778efb056d303a1f1947eb13deb3b018a2d1297777b652a204b333b"
+        },
+        "repeated": {
+          "C": 10.0,
+          "scheme": null,
+          "width": 2048,
+          "model_sha256": "b5d1314cdfb6d3e987b159db9d9181c83d12a3de37d9bd06cc328ca4f7b0351e"
+        },
+        "grid": {
+          "C": 10.0,
+          "scheme": null,
+          "width": 2048,
+          "model_sha256": "ea8fb8e2fc1c2def5f2976e88d75a434d05eacbc3177000a696b3eb9469fc2a3"
+        },
+        "coarse_fused": {
+          "C": 0.1,
+          "scheme": "unit",
+          "width": 768,
+          "model_sha256": "0471a9a3c22bc036a5762a9b0a9a784960f21f44a457cc0ac59dbff56ab08ed2"
+        },
+        "grid_fused": {
+          "C": 0.1,
+          "scheme": "unit",
+          "width": 2304,
+          "model_sha256": "80f6ef088ae12c9430e11237ced151b9d9caab3bc4582b8eda3913dbd85c2058"
+        }
+      }
+    }
+  }
+}

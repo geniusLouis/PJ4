@@ -1,0 +1,7 @@
+dataset,split,reference,both,fixed,lost,neither,net
+food101,val,hsv,156,167,89,260,78
+food101,val,bovw,254,69,24,325,45
+food101,val,early,262,61,66,283,-5
+imagenette,val,hsv,490,322,86,522,236
+imagenette,val,bovw,553,259,96,512,163
+imagenette,val,early,728,84,84,524,0

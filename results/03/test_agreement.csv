@@ -1,0 +1,9 @@
+dataset,split,group,n,early_correct,late_correct
+food101,test,both,241,237,241
+food101,test,hsv_only,302,185,103
+food101,test,bovw_only,387,256,329
+food101,test,neither,570,86,43
+imagenette,test,both,820,808,820
+imagenette,test,hsv_only,712,469,511
+imagenette,test,bovw_only,937,697,610
+imagenette,test,neither,1456,242,192

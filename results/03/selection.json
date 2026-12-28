@@ -1,0 +1,30 @@
+{
+  "food101": {
+    "fusion": {
+      "rule": "weighted",
+      "alpha": 0.3
+    },
+    "sha256": {
+      "food101.csv": "53177f8f08f008530a0d577c7262d5ae0cb5314d2d144b0db4c2e56a0326e5e9",
+      "food101_labels.csv": "56c63bdb602695661149aaa768f735fa9e4b7343102e87e887c646975f417a72",
+      "selection.json": "d1da2293d02dd0ce3d67c7964b414504a86c259baf6191c577ffe7622c2ffaf3",
+      "late_fusion.py": "501ba06661f3a506cd1af669606c6958ffe6160e7255204c93d1af7c13e6562e",
+      "hsv_margins.csv": "235100acbee4b24d8ce02e964a2cd46491e1a42b24bd1c1609fe6827fe2da4ab",
+      "bovw_margins.csv": "4afdfdf69bc7df9b14a757d4256a2c952b97e9a00571592b56d991da2c64847d"
+    }
+  },
+  "imagenette": {
+    "fusion": {
+      "rule": "weighted",
+      "alpha": 0.5
+    },
+    "sha256": {
+      "imagenette.csv": "f70103cb97016a656998d6118c540a198ebe9f67f9d14aa40541e17ceeaedea2",
+      "imagenette_labels.csv": "b328da9fd7975cf70ab116819ed90a9614495e17a6a5341e03c741671f202fcd",
+      "selection.json": "d1da2293d02dd0ce3d67c7964b414504a86c259baf6191c577ffe7622c2ffaf3",
+      "late_fusion.py": "501ba06661f3a506cd1af669606c6958ffe6160e7255204c93d1af7c13e6562e",
+      "hsv_margins.csv": "08775cd29750c05e74f0842ab721234731d9eb5cdc0d9155c58ed58f32a566f6",
+      "bovw_margins.csv": "b3d6b284fbd6e32784de915d7f025bdbe5789d617d3b209d8d245dba2d78bdcb"
+    }
+  }
+}

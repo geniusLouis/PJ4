@@ -2,16 +2,20 @@
 
 ## 分工依赖
 
+第 1、2 章已合并。第 3 章可从组内包直接读取单路验证分数，第 4、5 章先把原始 logits 交给第 6 章。具体步骤见[首页](../README.md)。
+
 每套数据各跑一次。特征按 train、val、test 分文件，第一批交 train 和 val。决策分数按 val、test 分文件。先走验证流程，配置锁定后再生成测试预测。为防止同时写文件，每人只更新自己输出的文件名和章节。
 
 | 输出人 | 交接文件 | 内容 | 接收人 |
 |---|---|---|---|
-| 02 于智博 | `hsv.npz` | 1024 维全图 HSV，L1 | 01 |
-| 03 杨晓芳 | `bovw.npz` | 256 维，Food-101 用 L1，Imagenette 用 L2 | 01、02 |
+| 02 于智博 | `hsv.npz` | 首次交接的 1024 维全图 HSV，L1 | 01 核查，主对照沿用 01 的版本 |
+| 01 卢远卓 | `hsv.npz`、`bovw.npz` | 统一版本，HSV 1024 维，BoVW 256 维，Food-101 词袋用 L1，Imagenette 用 L2 | 02、03 |
+| 03 杨晓芳 | 词袋对照、词典和描述子 | 另建词典时用新文件名，保留输入摘要 | 01 留档 |
 | 01 卢远卓 | `hsv_scores.npz`、`bovw_scores.npz` | margin 各类别的决策分数 | 03、06，另给 02 单路指标 |
 | 04 张帅宇 | `transfer_l3.npz`、`transfer_l4.npz`、`transfer_logits.npz` | 256、512 维特征和原模型 logits | 05 收 layer4，06 收 logits |
 | 05 竺钱成 | `scratch.npz`、`scratch_logits.npz` | 512 维特征和原模型 logits | 06 收 logits |
-| 02、03 | `early_scores.npz`、`late_scores.npz` | 早融合 margin、后融合综合分数（margin，越高越好） | 06 |
+| 02 卢远卓 | `early_scores.npz` | 全图早融合 margin | 03、06 |
+| 03 杨晓芳 | `late_scores.npz` | 后融合综合分数（margin，越高越好） | 06 |
 | 04、05 | `multilevel_scores.npz`、`deep_scores.npz` | 多层、双分支分类头输出 logits | 06 |
 | 06 郑周锐 | `ensemble_scores.npz` | 深度决策融合后的 probability | 全组 |
 

@@ -47,7 +47,7 @@ select 只读取 train 和 val，保存 LinearSVC 权重、截距、候选结果
 
 ## 对齐组员另行提取的特征
 
-本章尚未用第 2、3 章另行导出的矩阵做等值核对。与 PJ2 记录相比，[原始关键点计数](sift_comparison.csv)有 2,012 张不同，单图相差不超过 4 个。每图截断到 128 个后仍有 9 张计数不同，计数相同也不能证明特征向量相同。
+第 2 章已核对首次 HSV 交接，主实验采用本章同版特征，见[矩阵差异](../02/hsv_comparison.csv)。第 3 章沿用本章的词袋与单路分数，另建词典时单列对照。与 PJ2 记录相比，[原始关键点计数](sift_comparison.csv)有 2,012 张不同，单图相差不超过 4 个。每图截断到 128 个后仍有 9 张计数不同，计数相同也不能证明特征向量相同。
 
 1. 对照 [train 和 val](val_inputs.csv)、[test](test_inputs.csv) 的 SHA-256。文件一致时可直接用对应的基线。若仅打包方式不同，拿到本章完整交接包后可运行 `python code/verify_01.py --compare artifacts`，逐项比较全部 12 个矩阵。
 2. 如果矩阵不同，优先同用一套输入。若决定沿用第 2、3 章的文件，按上述流程用新的输出目录重新执行 prepare_protocol、select、test 和 plot_baselines，两个训练命令均指定 `--inputs artifacts`。先用 `python code/check_inputs.py` 检查训练和验证输入，配置锁定后再测。用对应的新分数和单路结果更新融合对照。重建与 SIFT 计数检查仅用于本章独立提取的输入。

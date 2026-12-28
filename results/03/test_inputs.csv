@@ -1,0 +1,7 @@
+dataset,split,method,file,n,width,sha256,constant_rows
+food101,test,hsv,hsv_scores.npz,1500,6,9c0bf759b3cdb264a50782c85bd782dc474e0377b02f9744cf83f0c4cbf4eb59,0
+food101,test,bovw,bovw_scores.npz,1500,6,3eb67aa73686f782e5dcb686f5a3d04234edb486e30d73e90d77aa9fb795c3d0,0
+food101,test,early,early_scores.npz,1500,6,a9d68f52f38bdbe70166ef97cae0f8b4c4ea604cc3a36aabe9aa52717bbf0a4d,0
+imagenette,test,hsv,hsv_scores.npz,3925,10,792c21483fcfab98b97e933551b15c20307c1570dd7e941c4876439a2a6d1b75,0
+imagenette,test,bovw,bovw_scores.npz,3925,10,9c199d01fc2654d45f855d3859bd2c53732e546ee4b3e767c3475a2911ec6352,0
+imagenette,test,early,early_scores.npz,3925,10,6b0bf6e9ffd9803d181a7fa03f84b0b500b8cc25b48f4dbf42f35185a77bc127,0

@@ -1,0 +1,51 @@
+{
+  "dataset": "imagenette",
+  "seed": 42,
+  "cap": 128,
+  "workers": 6,
+  "opencv": "4.13.0",
+  "sift_seconds": 164.28364259999944,
+  "used": 1693379,
+  "empty_ids": [
+    "n03888257/n03888257_4117.JPEG"
+  ],
+  "manifest_sha256": "f70103cb97016a656998d6118c540a198ebe9f67f9d14aa40541e17ceeaedea2",
+  "descriptors_sha256": "c0656082ee1d5602cf8c279e5ba2785d657f7ce2267c753a6e92090d1839a8e8",
+  "norm": "l2",
+  "kmeans": {
+    "batch_size": 4096,
+    "n_init": 3,
+    "max_iter": 100,
+    "max_no_improvement": 10
+  },
+  "sampled": 100000,
+  "reference_sha256": "6f6e03d965baea96edd8bd58eeb8f432c26aaef61aa6e72a135cda9fb472b28a",
+  "classifier": {
+    "dual": "auto",
+    "loss": "squared_hinge",
+    "penalty": "l2",
+    "multi_class": "ovr",
+    "tol": 0.0001,
+    "max_iter": 10000,
+    "fit_intercept": true,
+    "random_state": 42
+  },
+  "split_counts": {
+    "train": 1016902,
+    "val": 179560,
+    "test": 496917
+  },
+  "k128": {
+    "dictionary_sha256": "d676bf476106a1f35705e2a87abac6c884a37f75de449408ea4e0df4bebfc782",
+    "C": 0.1,
+    "model_sha256": "575cb3bb685548cbc4f797f98f753da4c4c4ec7edbb800452eb0ae154487a15e"
+  },
+  "same_centers_as_01": false,
+  "train_rows_different_from_01": 8048,
+  "val_rows_different_from_01": 1420,
+  "k256": {
+    "dictionary_sha256": "477a407cdb729153a0fe29dc193fb81ab2c54e34455c5a9fbbe1462e4fbc74c9",
+    "C": 0.1,
+    "model_sha256": "2b818452f85a944f1110673650b8e7b968d8af54968b62b250f594f09bec2134"
+  }
+}

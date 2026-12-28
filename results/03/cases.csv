@@ -1,0 +1,7 @@
+dataset,case,sample_id,y_true,hsv,bovw,early,late,path,hsv_rank,bovw_rank,hsv_true_z,bovw_true_z,late_true,late_best_other
+food101,recovered,sushi/2998728,sushi,tuna_tartare,waffles,tuna_tartare,sushi,food-101-coursework-6classes/images/sushi/2998728.jpg,2,2,0.6469939065132052,0.9443895292810964,0.8551708459854126,0.7404851913452148
+food101,regressed,takoyaki/2189202,takoyaki,tacos,takoyaki,takoyaki,tacos,food-101-coursework-6classes/images/takoyaki/2189202.jpg,3,1,0.18480090338833638,1.264832939726486,0.9408233165740967,1.189357876777649
+food101,failed,takoyaki/1128320,takoyaki,tacos,tacos,tacos,tacos,food-101-coursework-6classes/images/takoyaki/1128320.jpg,6,2,-1.3083642004466896,1.0311638778884824,0.3293054401874542,1.330590844154358
+imagenette,recovered,n01440764/n01440764_10852.JPEG,tench,English springer,golf ball,English springer,tench,imagenette2-320/val/n01440764/n01440764_10852.JPEG,2,2,0.9951683371884209,1.0421222508400196,1.0186452865600586,1.017566442489624
+imagenette,regressed,n03000684/ILSVRC2012_val_00024480.JPEG,chain saw,cassette player,chain saw,chain saw,cassette player,imagenette2-320/val/n03000684/ILSVRC2012_val_00024480.JPEG,2,1,1.057100014464055,1.437718108594823,1.2474091053009033,1.3587524890899658
+imagenette,failed,n03000684/ILSVRC2012_val_00025890.JPEG,chain saw,garbage truck,tench,tench,tench,imagenette2-320/val/n03000684/ILSVRC2012_val_00025890.JPEG,6,3,0.13195643422539824,0.802874111518276,0.4674152731895447,1.6122759580612183

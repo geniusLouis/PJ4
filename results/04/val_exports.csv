@@ -1,0 +1,5 @@
+dataset,split,file,kind,shape,sha256,method
+food101,val,artifacts/food101/val/transfer_logits.npz,logits,672x6,4adb47f0908e9976d00e1f545fc84d8872c6b3aa64daa8d07f4b60a0e4fc5714,orig_transfer
+food101,val,artifacts/food101/val/multilevel_scores.npz,logits,672x6,4e808459c6aa00c66b506c3d9538f143636919ca23eb4c6c73600dc712b3e97c,equal_proj
+imagenette,val,artifacts/imagenette/val/transfer_logits.npz,logits,1420x10,70cca33ca13893f440ef93129eb331a86a7782edfdf2d82248e3a8ec29b59d5c,orig_transfer
+imagenette,val,artifacts/imagenette/val/multilevel_scores.npz,logits,1420x10,84dc01d7cacf96eaa5ff1dbd4e874cb92b73d14e6dd08ca2954d2b17bb169cad,equal_proj

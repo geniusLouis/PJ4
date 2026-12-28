@@ -1,0 +1,7 @@
+case,dataset,sample_id,path,y_true,orig_transfer,l3_linear,l4_linear,multilevel,orig_true_prob,ml_true_prob,delta_true_prob
+recovered,food101,waffles/1236559,food-101-coursework-6classes/images/waffles/1236559.jpg,waffles,takoyaki,waffles,takoyaki,waffles,0.1132,0.9071,0.7939
+regressed,food101,tiramisu/2997481,food-101-coursework-6classes/images/tiramisu/2997481.jpg,tiramisu,tiramisu,waffles,tiramisu,waffles,0.8908,0.4064,-0.4844
+both_wrong,food101,tiramisu/626772,food-101-coursework-6classes/images/tiramisu/626772.jpg,tiramisu,waffles,waffles,waffles,waffles,0.0073,0.001,-0.0063
+recovered,imagenette,n03417042/n03417042_3280.JPEG,imagenette2-320/val/n03417042/n03417042_3280.JPEG,garbage truck,cassette player,garbage truck,cassette player,garbage truck,0.1638,0.9985,0.8347
+regressed,imagenette,n03394916/n03394916_47651.JPEG,imagenette2-320/val/n03394916/n03394916_47651.JPEG,French horn,French horn,chain saw,French horn,chain saw,0.6736,0.1253,-0.5483
+both_wrong,imagenette,n03445777/n03445777_16150.JPEG,imagenette2-320/val/n03445777/n03445777_16150.JPEG,golf ball,parachute,church,parachute,parachute,0.0069,0.0,-0.0069

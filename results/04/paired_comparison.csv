@@ -1,0 +1,11 @@
+dataset,split,reference,method,n,both_correct,fixed,lost,both_wrong,net_gain
+food101,test,orig_transfer,multilevel(equal_proj),1500,1263,80,42,115,38
+food101,test,l3_linear,multilevel(equal_proj),1500,1246,97,50,107,47
+food101,test,l4_linear,multilevel(equal_proj),1500,1270,73,31,126,42
+food101,test,orig_transfer,l4_linear,1500,1259,42,46,153,-4
+food101,test,equal_proj,gated_proj,1500,1314,51,29,106,22
+imagenette,test,orig_transfer,multilevel(equal_proj),3925,3851,17,28,29,-11
+imagenette,test,l3_linear,multilevel(equal_proj),3925,3635,233,10,47,223
+imagenette,test,l4_linear,multilevel(equal_proj),3925,3840,28,22,35,6
+imagenette,test,orig_transfer,l4_linear,3925,3853,9,26,37,-17
+imagenette,test,equal_proj,gated_proj,3925,3856,18,12,39,6

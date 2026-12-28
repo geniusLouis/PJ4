@@ -1,0 +1,17 @@
+dataset,split,filename,relative_path,kind,rows,cols,bytes,sha256,extract_seconds
+food101,train,transfer_l3.npz,artifacts/food101/train/transfer_l3.npz,feature,3828,256,3515318,cc63071c3f6ad353a5be7ddb94548fad1aebbb6f209c23153a40ea2f26ea2316,42.8178
+food101,train,transfer_l4.npz,artifacts/food101/train/transfer_l4.npz,feature,3828,512,7100189,c4b2debfa5580a42766647cb4645edc0e2833eb1eefdd80f547d6cafe78a08f5,42.8178
+food101,val,transfer_l3.npz,artifacts/food101/val/transfer_l3.npz,feature,672,256,619287,40f09c54838d2932c88b8e66f158f34b36f92c04ef56af6d6819fc24ef469e47,8.8837
+food101,val,transfer_l4.npz,artifacts/food101/val/transfer_l4.npz,feature,672,512,1248284,2636e59031486e78142f09daa8d35e555ff238af9d2abd756678b2df1be692fc,8.8837
+food101,val,transfer_logits.npz,artifacts/food101/val/transfer_logits.npz,logits,672,6,20877,4adb47f0908e9976d00e1f545fc84d8872c6b3aa64daa8d07f4b60a0e4fc5714,8.8837
+food101,test,transfer_l3.npz,artifacts/food101/test/transfer_l3.npz,feature,1500,256,1378970,ceb1131055afe04b709d22ee367bbc3ad1a20bba7d06012ac56c26f38ae6062d,17.4887
+food101,test,transfer_l4.npz,artifacts/food101/test/transfer_l4.npz,feature,1500,512,2783926,5ef57afce0f3c58a98fcb27339ec433915ae0a3312831b7f1c738a80200b873d,17.4887
+food101,test,transfer_logits.npz,artifacts/food101/test/transfer_logits.npz,logits,1500,6,43978,db33c7ad407707dadec5324155f837bd5f40c0c7fc915d0ae4e5e453284b65bd,17.4887
+imagenette,train,transfer_l3.npz,artifacts/imagenette/train/transfer_l3.npz,feature,8049,256,7395341,1f8cea5425465eec4f45632895c61f4127c63ea3b0f969d4a3ead97c32e5d582,85.1623
+imagenette,train,transfer_l4.npz,artifacts/imagenette/train/transfer_l4.npz,feature,8049,512,14930993,ca360923aa5cdc325dc4e83b38d544fd9aaadf20d71d6aa6d466b85bdee455d1,85.1623
+imagenette,val,transfer_l3.npz,artifacts/imagenette/val/transfer_l3.npz,feature,1420,256,1307465,164e37e8106c39e9cad96bc404ef228ce5d2ced66ed1a2991c0cf4dc891da355,15.6785
+imagenette,val,transfer_l4.npz,artifacts/imagenette/val/transfer_l4.npz,feature,1420,512,2637059,e246d3c29e98db1b5e78b6db8d1132f257a484a08cca2e6d0ea8bd11a341f9bd,15.6785
+imagenette,val,transfer_logits.npz,artifacts/imagenette/val/transfer_logits.npz,logits,1420,10,59994,70cca33ca13893f440ef93129eb331a86a7782edfdf2d82248e3a8ec29b59d5c,15.6785
+imagenette,test,transfer_l3.npz,artifacts/imagenette/test/transfer_l3.npz,feature,3925,256,3607376,f0fa8125c04fb684a84b976f6a9ee9efdfa152b5d7eaf3f5a7bb57eee45bd07c,35.9778
+imagenette,test,transfer_l4.npz,artifacts/imagenette/test/transfer_l4.npz,feature,3925,512,7281776,c7e3f936650cdff2f4989a9d4cfb5818b4007d5cd6015346b9ab10f1c2cb9c9a,35.9778
+imagenette,test,transfer_logits.npz,artifacts/imagenette/test/transfer_logits.npz,logits,3925,10,158969,a5ba460674ac41a3ec7d2b254eff5bdeaa02c66e287ede35ba1894374470cbee,35.9778

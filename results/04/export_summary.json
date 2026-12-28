@@ -1,0 +1,181 @@
+{
+  "environment": {
+    "python": "3.12.13",
+    "torch": "2.9.1+cu128",
+    "torchvision": "0.24.1+cu128",
+    "numpy": "2.3.5",
+    "device": "cpu",
+    "threads": 8,
+    "hardware": "x86_64",
+    "batch_size": 64,
+    "workers": 4
+  },
+  "datasets": {
+    "food101": {
+      "dataset": "food101",
+      "class_names": [
+        "sushi",
+        "tacos",
+        "takoyaki",
+        "tiramisu",
+        "tuna_tartare",
+        "waffles"
+      ],
+      "checkpoint_file": "food101_transfer_best.pt",
+      "checkpoint_sha256": "4f913891340d382c90fa2b9b43aa7e79bfd263e78d81f40dfd89e9786433e65e",
+      "checkpoint_source": "第3、4章原训练 (张帅宇)",
+      "checkpoint_epoch": 9,
+      "checkpoint_recorded_val_macro_f1": 0.8229691787372992,
+      "parameters": {
+        "total": 11179590,
+        "trainable": 3078,
+        "frozen": 11176512
+      },
+      "transform": "PJ3 build_transform('val') -> Resize(256, bilinear, antialias=True) + CenterCrop(224) + ImageNet Normalize",
+      "shuffle": false,
+      "inference_mode": true,
+      "bn_audit": {
+        "batchnorm_layers": 20,
+        "batchnorm_all_eval": true,
+        "backbone_param_tensors_total": 60,
+        "backbone_param_tensors_changed": 0,
+        "backbone_buffers_total": 60,
+        "backbone_buffers_changed": 0,
+        "explicit_vs_backbone_l4_max_abs_diff": 0.0,
+        "explicit_vs_model_logits_max_abs_diff": 0.0
+      },
+      "splits": {
+        "train": {
+          "samples": 3828,
+          "extract_seconds": 42.81779724173248,
+          "images_per_second": 89.4020768604376,
+          "orig_transfer_metrics": {
+            "n": 3828,
+            "correct": 3223,
+            "accuracy": 0.8419540229885057,
+            "macro_f1": 0.8416435149873728
+          },
+          "l3_mean": 0.12865479290485382,
+          "l3_std": 0.08235462009906769,
+          "l4_mean": 0.8900050520896912,
+          "l4_std": 0.8634787201881409
+        },
+        "val": {
+          "samples": 672,
+          "extract_seconds": 8.883719582110643,
+          "images_per_second": 75.64399053671418,
+          "orig_transfer_metrics": {
+            "n": 672,
+            "correct": 553,
+            "accuracy": 0.8229166666666666,
+            "macro_f1": 0.8229691787372992
+          },
+          "l3_mean": 0.12852177023887634,
+          "l3_std": 0.08299718052148819,
+          "l4_mean": 0.8883699774742126,
+          "l4_std": 0.8634499907493591
+        },
+        "test": {
+          "samples": 1500,
+          "extract_seconds": 17.488745702430606,
+          "images_per_second": 85.76944427704316,
+          "orig_transfer_metrics": {
+            "n": 1500,
+            "correct": 1305,
+            "accuracy": 0.87,
+            "macro_f1": 0.8700693821164166
+          },
+          "l3_mean": 0.12856926023960114,
+          "l3_std": 0.08246345818042755,
+          "l4_mean": 0.8855255246162415,
+          "l4_std": 0.8619346022605896
+        }
+      }
+    },
+    "imagenette": {
+      "dataset": "imagenette",
+      "class_names": [
+        "tench",
+        "English springer",
+        "cassette player",
+        "chain saw",
+        "church",
+        "French horn",
+        "garbage truck",
+        "gas pump",
+        "golf ball",
+        "parachute"
+      ],
+      "checkpoint_file": "imagenette_transfer_best.pt",
+      "checkpoint_sha256": "d77e7a4481584f9d58cefc6578966bf7577abf5176265cde55d3174c47d6515b",
+      "checkpoint_source": "第3、4章原训练 (张帅宇)",
+      "checkpoint_epoch": 7,
+      "checkpoint_recorded_val_macro_f1": 0.9885105888008349,
+      "parameters": {
+        "total": 11181642,
+        "trainable": 5130,
+        "frozen": 11176512
+      },
+      "transform": "PJ3 build_transform('val') -> Resize(256, bilinear, antialias=True) + CenterCrop(224) + ImageNet Normalize",
+      "shuffle": false,
+      "inference_mode": true,
+      "bn_audit": {
+        "batchnorm_layers": 20,
+        "batchnorm_all_eval": true,
+        "backbone_param_tensors_total": 60,
+        "backbone_param_tensors_changed": 0,
+        "backbone_buffers_total": 60,
+        "backbone_buffers_changed": 0,
+        "explicit_vs_backbone_l4_max_abs_diff": 0.0,
+        "explicit_vs_model_logits_max_abs_diff": 0.0
+      },
+      "splits": {
+        "train": {
+          "samples": 8049,
+          "extract_seconds": 85.16229588165879,
+          "images_per_second": 94.51365673824553,
+          "orig_transfer_metrics": {
+            "n": 8049,
+            "correct": 7981,
+            "accuracy": 0.9915517455584545,
+            "macro_f1": 0.9913905076569852
+          },
+          "l3_mean": 0.12463024258613586,
+          "l3_std": 0.08367343246936798,
+          "l4_mean": 0.9187645316123962,
+          "l4_std": 0.9208953380584717
+        },
+        "val": {
+          "samples": 1420,
+          "extract_seconds": 15.678508706390858,
+          "images_per_second": 90.56983840696412,
+          "orig_transfer_metrics": {
+            "n": 1420,
+            "correct": 1404,
+            "accuracy": 0.9887323943661972,
+            "macro_f1": 0.9885105888008349
+          },
+          "l3_mean": 0.12455713003873825,
+          "l3_std": 0.08380547910928726,
+          "l4_mean": 0.920293390750885,
+          "l4_std": 0.9257784485816956
+        },
+        "test": {
+          "samples": 3925,
+          "extract_seconds": 35.977804355323315,
+          "images_per_second": 109.09503985390516,
+          "orig_transfer_metrics": {
+            "n": 3925,
+            "correct": 3879,
+            "accuracy": 0.98828025477707,
+            "macro_f1": 0.988169014618063
+          },
+          "l3_mean": 0.12443942576646805,
+          "l3_std": 0.08361431956291199,
+          "l4_mean": 0.9178321361541748,
+          "l4_std": 0.9204821586608887
+        }
+      }
+    }
+  }
+}

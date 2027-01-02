@@ -1,0 +1,9 @@
+dataset,method,correct,n
+food101,hsv,553,1500
+food101,sift,655,1500
+food101,scratch,1115,1500
+food101,transfer,1305,1500
+imagenette,hsv,1544,3925
+imagenette,sift,1769,3925
+imagenette,scratch,3182,3925
+imagenette,transfer,3879,3925

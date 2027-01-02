@@ -1,0 +1,112 @@
+{
+  "python": "3.9.25",
+  "torch": "2.8.0+cu128",
+  "torchvision": "0.23.0+cu128",
+  "numpy": "1.23.5",
+  "device": "cuda",
+  "hardware": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "workers": 4,
+  "batch_size": 64,
+  "transform": "PJ3 build_transform(val), all splits",
+  "seed": 42,
+  "datasets": {
+    "food101": {
+      "checkpoint": "food101_scratch_best.pt",
+      "sha256": "d98a3160928f4ef0f8b1b4336541b62c41a5b2081fc463dc190afc88056fc050",
+      "epoch": 10,
+      "classes": [
+        "sushi",
+        "tacos",
+        "takoyaki",
+        "tiramisu",
+        "tuna_tartare",
+        "waffles"
+      ],
+      "seconds": 38.2106353,
+      "files": [
+        {
+          "path": "artifacts/food101/val/scratch.npz",
+          "rows": 672,
+          "cols": 512,
+          "sha256": "80fdf02bf01aa1964ac7146a4d7d28d45a06deba0145f903492e85962bc0d5b4"
+        },
+        {
+          "path": "artifacts/food101/val/scratch_logits.npz",
+          "rows": 672,
+          "cols": 6,
+          "sha256": "938e6d965ea12dfc532b2c3d0c75b0c0ac647765d2e3c9fb37aa0fc458a3c44a"
+        },
+        {
+          "path": "artifacts/food101/train/scratch.npz",
+          "rows": 3828,
+          "cols": 512,
+          "sha256": "ca4647369a3b2a1ad2b8092549fc04339fc254ea6954674a004e0ad2a3c12daf"
+        },
+        {
+          "path": "artifacts/food101/test/scratch.npz",
+          "rows": 1500,
+          "cols": 512,
+          "sha256": "a299be1128aa65e7e9c5beb8e75833e820ebaa488de8f3781a586af374207e73"
+        },
+        {
+          "path": "artifacts/food101/test/scratch_logits.npz",
+          "rows": 1500,
+          "cols": 6,
+          "sha256": "78668dc2a5e30a67c1a5693adbea5bd999644eb6eff8f2277427c5a6d685ff67"
+        }
+      ],
+      "state_unchanged": true
+    },
+    "imagenette": {
+      "checkpoint": "imagenette_scratch_best.pt",
+      "sha256": "d8d8235c09ae9d22a7aa60fa38e7552cbb7f1f20b5444fafd40038e44363eaa0",
+      "epoch": 10,
+      "classes": [
+        "tench",
+        "English springer",
+        "cassette player",
+        "chain saw",
+        "church",
+        "French horn",
+        "garbage truck",
+        "gas pump",
+        "golf ball",
+        "parachute"
+      ],
+      "seconds": 51.0370449,
+      "files": [
+        {
+          "path": "artifacts/imagenette/val/scratch.npz",
+          "rows": 1420,
+          "cols": 512,
+          "sha256": "2d48edc94b46ca04f8f4c9a130396ba5a543844fe05dd57f29fdd3c1ac8a37f0"
+        },
+        {
+          "path": "artifacts/imagenette/val/scratch_logits.npz",
+          "rows": 1420,
+          "cols": 10,
+          "sha256": "0316f8ecf9b9b5a6d031212c2cc69f514fcbb50a8cefa2775821366d890489c0"
+        },
+        {
+          "path": "artifacts/imagenette/train/scratch.npz",
+          "rows": 8049,
+          "cols": 512,
+          "sha256": "487f956d0aacf1bc409e099b286570c8e074c252786cdb97d5998789bac62c1d"
+        },
+        {
+          "path": "artifacts/imagenette/test/scratch.npz",
+          "rows": 3925,
+          "cols": 512,
+          "sha256": "a1d63c9e8b9785d5dd6c795e6f8a059010949943dfd863583e3df42ad3b1681c"
+        },
+        {
+          "path": "artifacts/imagenette/test/scratch_logits.npz",
+          "rows": 3925,
+          "cols": 10,
+          "sha256": "6535ae3379abcb2f853f6b1b2d6fc96e2f54eafb32378dc60c3cf0cd81d61219"
+        }
+      ],
+      "state_unchanged": true
+    }
+  }
+}

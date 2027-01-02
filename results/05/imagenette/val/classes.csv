@@ -1,0 +1,61 @@
+method,label,support,f1
+scratch,tench,144,0.9023569023569024
+scratch,English springer,143,0.9032258064516129
+scratch,cassette player,149,0.8262295081967214
+scratch,chain saw,129,0.6292134831460674
+scratch,church,141,0.8013698630136986
+scratch,French horn,143,0.851985559566787
+scratch,garbage truck,144,0.8601398601398601
+scratch,gas pump,140,0.8268551236749117
+scratch,golf ball,143,0.8256227758007118
+scratch,parachute,144,0.7985347985347986
+transfer,tench,144,0.9965156794425087
+transfer,English springer,143,1.0
+transfer,cassette player,149,0.9831649831649831
+transfer,chain saw,129,0.9509433962264151
+transfer,church,141,0.9964664310954063
+transfer,French horn,143,0.993006993006993
+transfer,garbage truck,144,0.993006993006993
+transfer,gas pump,140,0.9710144927536232
+transfer,golf ball,143,0.9930555555555556
+transfer,parachute,144,0.986013986013986
+concat,tench,144,1.0
+concat,English springer,143,1.0
+concat,cassette player,149,0.9764309764309764
+concat,chain saw,129,0.9615384615384616
+concat,church,141,0.9859154929577465
+concat,French horn,143,0.993006993006993
+concat,garbage truck,144,0.9791666666666666
+concat,gas pump,140,0.9819494584837545
+concat,golf ball,143,0.9930555555555556
+concat,parachute,144,0.986013986013986
+fixed,tench,144,1.0
+fixed,English springer,143,1.0
+fixed,cassette player,149,0.9797297297297297
+fixed,chain saw,129,0.9615384615384616
+fixed,church,141,0.9894736842105263
+fixed,French horn,143,0.993006993006993
+fixed,garbage truck,144,0.9825783972125436
+fixed,gas pump,140,0.9856115107913669
+fixed,golf ball,143,0.9930555555555556
+fixed,parachute,144,0.986013986013986
+gated,tench,144,1.0
+gated,English springer,143,0.9964912280701754
+gated,cassette player,149,0.9831649831649831
+gated,chain saw,129,0.9727626459143969
+gated,church,141,0.9894736842105263
+gated,French horn,143,0.9894736842105263
+gated,garbage truck,144,0.9861111111111112
+gated,gas pump,140,0.9856115107913669
+gated,golf ball,143,0.9930555555555556
+gated,parachute,144,0.9826989619377162
+weighted,tench,144,0.9965156794425087
+weighted,English springer,143,1.0
+weighted,cassette player,149,0.9764309764309764
+weighted,chain saw,129,0.9652509652509652
+weighted,church,141,0.9964664310954063
+weighted,French horn,143,0.9964912280701754
+weighted,garbage truck,144,0.9895470383275261
+weighted,gas pump,140,0.9857142857142858
+weighted,golf ball,143,0.9930555555555556
+weighted,parachute,144,0.9861111111111112

@@ -1,0 +1,3 @@
+branch,accuracy,macro_f1,fixed,lost,net
+scratch,0.716,0.7154659140259542,286,33,253
+transfer,0.87,0.8700693821164167,71,49,22

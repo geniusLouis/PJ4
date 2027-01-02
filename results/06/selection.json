@@ -1,0 +1,26 @@
+{
+  "food101": {
+    "temperatures": [
+      1,
+      1
+    ],
+    "scratch_weight": 0.15,
+    "mode": "raw",
+    "fitted_temperatures": [
+      1.1,
+      0.75
+    ]
+  },
+  "imagenette": {
+    "temperatures": [
+      1,
+      1
+    ],
+    "scratch_weight": 0.1,
+    "mode": "raw",
+    "fitted_temperatures": [
+      1.05,
+      0.65
+    ]
+  }
+}

@@ -1,0 +1,417 @@
+dataset,split,method,label,support,f1
+food101,val,hsv,sushi,112,0.41509433962264153
+food101,val,hsv,tacos,112,0.3858267716535433
+food101,val,hsv,takoyaki,112,0.3163841807909605
+food101,val,hsv,tiramisu,112,0.43478260869565216
+food101,val,hsv,tuna_tartare,112,0.24
+food101,val,hsv,waffles,112,0.33636363636363636
+food101,val,bovw,sushi,112,0.44155844155844154
+food101,val,bovw,tacos,112,0.4192139737991266
+food101,val,bovw,takoyaki,112,0.3778801843317972
+food101,val,bovw,tiramisu,112,0.4304932735426009
+food101,val,bovw,tuna_tartare,112,0.36363636363636365
+food101,val,bovw,waffles,112,0.4425531914893617
+food101,val,early,sushi,112,0.5388127853881278
+food101,val,early,tacos,112,0.47619047619047616
+food101,val,early,takoyaki,112,0.4126984126984127
+food101,val,early,tiramisu,112,0.5238095238095238
+food101,val,early,tuna_tartare,112,0.42718446601941745
+food101,val,early,waffles,112,0.5263157894736842
+food101,val,late,sushi,112,0.49777777777777776
+food101,val,late,tacos,112,0.4686192468619247
+food101,val,late,takoyaki,112,0.4700460829493088
+food101,val,late,tiramisu,112,0.5067873303167421
+food101,val,late,tuna_tartare,112,0.4519230769230769
+food101,val,late,waffles,112,0.48717948717948717
+food101,val,multilevel,sushi,112,0.8782608695652174
+food101,val,multilevel,tacos,112,0.8506787330316742
+food101,val,multilevel,takoyaki,112,0.9082969432314411
+food101,val,multilevel,tiramisu,112,0.9107142857142857
+food101,val,multilevel,tuna_tartare,112,0.8161434977578476
+food101,val,multilevel,waffles,112,0.8940092165898618
+food101,val,deep,sushi,112,0.8384279475982532
+food101,val,deep,tacos,112,0.8407079646017699
+food101,val,deep,takoyaki,112,0.8828828828828829
+food101,val,deep,tiramisu,112,0.8938053097345132
+food101,val,deep,tuna_tartare,112,0.7892376681614349
+food101,val,deep,waffles,112,0.8715596330275229
+food101,val,ensemble,sushi,112,0.8270042194092827
+food101,val,ensemble,tacos,112,0.8018018018018018
+food101,val,ensemble,takoyaki,112,0.8245614035087719
+food101,val,ensemble,tiramisu,112,0.8869565217391304
+food101,val,ensemble,tuna_tartare,112,0.7685185185185185
+food101,val,ensemble,waffles,112,0.8909952606635071
+food101,val,scratch,sushi,112,0.6118721461187214
+food101,val,scratch,tacos,112,0.5700934579439252
+food101,val,scratch,takoyaki,112,0.7312775330396476
+food101,val,scratch,tiramisu,112,0.7540983606557377
+food101,val,scratch,tuna_tartare,112,0.6296296296296297
+food101,val,scratch,waffles,112,0.6964285714285714
+food101,val,transfer,sushi,112,0.8067226890756303
+food101,val,transfer,tacos,112,0.7945205479452054
+food101,val,transfer,takoyaki,112,0.8103448275862069
+food101,val,transfer,tiramisu,112,0.8820960698689956
+food101,val,transfer,tuna_tartare,112,0.772093023255814
+food101,val,transfer,waffles,112,0.8720379146919431
+food101,val,raw_equal,sushi,112,0.8138528138528138
+food101,val,raw_equal,tacos,112,0.7857142857142857
+food101,val,raw_equal,takoyaki,112,0.8053097345132744
+food101,val,raw_equal,tiramisu,112,0.8841201716738197
+food101,val,raw_equal,tuna_tartare,112,0.7699530516431925
+food101,val,raw_equal,waffles,112,0.8571428571428571
+food101,val,raw_weighted,sushi,112,0.8270042194092827
+food101,val,raw_weighted,tacos,112,0.8018018018018018
+food101,val,raw_weighted,takoyaki,112,0.8245614035087719
+food101,val,raw_weighted,tiramisu,112,0.8869565217391304
+food101,val,raw_weighted,tuna_tartare,112,0.7685185185185185
+food101,val,raw_weighted,waffles,112,0.8909952606635071
+food101,val,scaled_equal,sushi,112,0.8189655172413793
+food101,val,scaled_equal,tacos,112,0.8018018018018018
+food101,val,scaled_equal,takoyaki,112,0.8347826086956521
+food101,val,scaled_equal,tiramisu,112,0.8859649122807017
+food101,val,scaled_equal,tuna_tartare,112,0.7813953488372093
+food101,val,scaled_equal,waffles,112,0.8755760368663594
+food101,val,scaled_weighted,sushi,112,0.8235294117647058
+food101,val,scaled_weighted,tacos,112,0.7963800904977375
+food101,val,scaled_weighted,takoyaki,112,0.8333333333333334
+food101,val,scaled_weighted,tiramisu,112,0.8820960698689956
+food101,val,scaled_weighted,tuna_tartare,112,0.772093023255814
+food101,val,scaled_weighted,waffles,112,0.892018779342723
+food101,test,hsv,sushi,250,0.38010657193605685
+food101,test,hsv,tacos,250,0.3978685612788632
+food101,test,hsv,takoyaki,250,0.27423167848699764
+food101,test,hsv,tiramisu,250,0.4091710758377425
+food101,test,hsv,tuna_tartare,250,0.3020833333333333
+food101,test,hsv,waffles,250,0.368
+food101,test,bovw,sushi,250,0.4559386973180077
+food101,test,bovw,tacos,250,0.37083333333333335
+food101,test,bovw,takoyaki,250,0.3407707910750507
+food101,test,bovw,tiramisu,250,0.4498977505112474
+food101,test,bovw,tuna_tartare,250,0.4279835390946502
+food101,test,bovw,waffles,250,0.46037735849056605
+food101,test,early,sushi,250,0.5335968379446641
+food101,test,early,tacos,250,0.49049429657794674
+food101,test,early,takoyaki,250,0.37777777777777777
+food101,test,early,tiramisu,250,0.5708812260536399
+food101,test,early,tuna_tartare,250,0.5291666666666667
+food101,test,early,waffles,250,0.5387596899224806
+food101,test,late,sushi,250,0.5188118811881188
+food101,test,late,tacos,250,0.47378640776699027
+food101,test,late,takoyaki,250,0.39662447257383965
+food101,test,late,tiramisu,250,0.5058823529411764
+food101,test,late,tuna_tartare,250,0.46502057613168724
+food101,test,late,waffles,250,0.4980392156862745
+food101,test,multilevel,sushi,250,0.9012345679012346
+food101,test,multilevel,tacos,250,0.8640973630831643
+food101,test,multilevel,takoyaki,250,0.9050505050505051
+food101,test,multilevel,tiramisu,250,0.9426229508196722
+food101,test,multilevel,tuna_tartare,250,0.8409090909090909
+food101,test,multilevel,waffles,250,0.9215686274509803
+food101,test,deep,sushi,250,0.8957055214723927
+food101,test,deep,tacos,250,0.8537549407114624
+food101,test,deep,takoyaki,250,0.8742268041237113
+food101,test,deep,tiramisu,250,0.9382716049382716
+food101,test,deep,tuna_tartare,250,0.85546875
+food101,test,deep,waffles,250,0.89272030651341
+food101,test,ensemble,sushi,250,0.8843813387423936
+food101,test,ensemble,tacos,250,0.8499025341130604
+food101,test,ensemble,takoyaki,250,0.8617886178861789
+food101,test,ensemble,tiramisu,250,0.9471544715447154
+food101,test,ensemble,tuna_tartare,250,0.828
+food101,test,ensemble,waffles,250,0.9019607843137255
+food101,test,scratch,sushi,250,0.7352941176470589
+food101,test,scratch,tacos,250,0.6718146718146718
+food101,test,scratch,takoyaki,250,0.6653696498054474
+food101,test,scratch,tiramisu,250,0.7985074626865671
+food101,test,scratch,tuna_tartare,250,0.6952789699570815
+food101,test,scratch,waffles,250,0.726530612244898
+food101,test,transfer,sushi,250,0.8676171079429735
+food101,test,transfer,tacos,250,0.8461538461538461
+food101,test,transfer,takoyaki,250,0.8594704684317719
+food101,test,transfer,tiramisu,250,0.9411764705882353
+food101,test,transfer,tuna_tartare,250,0.8097165991902834
+food101,test,transfer,waffles,250,0.8962818003913894
+food101,test,raw_equal,sushi,250,0.8808080808080808
+food101,test,raw_equal,tacos,250,0.8373015873015873
+food101,test,raw_equal,takoyaki,250,0.8404040404040404
+food101,test,raw_equal,tiramisu,250,0.9271255060728745
+food101,test,raw_equal,tuna_tartare,250,0.8346774193548387
+food101,test,raw_equal,waffles,250,0.8914728682170543
+food101,test,raw_weighted,sushi,250,0.8843813387423936
+food101,test,raw_weighted,tacos,250,0.8499025341130604
+food101,test,raw_weighted,takoyaki,250,0.8617886178861789
+food101,test,raw_weighted,tiramisu,250,0.9471544715447154
+food101,test,raw_weighted,tuna_tartare,250,0.828
+food101,test,raw_weighted,waffles,250,0.9019607843137255
+food101,test,scaled_equal,sushi,250,0.8812877263581489
+food101,test,scaled_equal,tacos,250,0.8458498023715415
+food101,test,scaled_equal,takoyaki,250,0.8577235772357723
+food101,test,scaled_equal,tiramisu,250,0.9387755102040817
+food101,test,scaled_equal,tuna_tartare,250,0.8416833667334669
+food101,test,scaled_equal,waffles,250,0.8914728682170543
+food101,test,scaled_weighted,sushi,250,0.8861788617886179
+food101,test,scaled_weighted,tacos,250,0.8526522593320236
+food101,test,scaled_weighted,takoyaki,250,0.8704453441295547
+food101,test,scaled_weighted,tiramisu,250,0.9452332657200812
+food101,test,scaled_weighted,tuna_tartare,250,0.8336673346693386
+food101,test,scaled_weighted,waffles,250,0.9005847953216374
+imagenette,val,hsv,tench,144,0.5562130177514792
+imagenette,val,hsv,English springer,143,0.37333333333333335
+imagenette,val,hsv,cassette player,149,0.4176470588235294
+imagenette,val,hsv,chain saw,129,0.23834196891191708
+imagenette,val,hsv,church,141,0.3153526970954357
+imagenette,val,hsv,French horn,143,0.3925233644859813
+imagenette,val,hsv,garbage truck,144,0.33212996389891697
+imagenette,val,hsv,gas pump,140,0.27802690582959644
+imagenette,val,hsv,golf ball,143,0.4061302681992337
+imagenette,val,hsv,parachute,144,0.5838150289017341
+imagenette,val,bovw,tench,144,0.3728813559322034
+imagenette,val,bovw,English springer,143,0.4888888888888889
+imagenette,val,bovw,cassette player,149,0.5487804878048781
+imagenette,val,bovw,chain saw,129,0.13559322033898305
+imagenette,val,bovw,church,141,0.30115830115830117
+imagenette,val,bovw,French horn,143,0.5276872964169381
+imagenette,val,bovw,garbage truck,144,0.3609022556390977
+imagenette,val,bovw,gas pump,140,0.4589041095890411
+imagenette,val,bovw,golf ball,143,0.6597222222222222
+imagenette,val,bovw,parachute,144,0.5431309904153354
+imagenette,val,early,tench,144,0.6078431372549019
+imagenette,val,early,English springer,143,0.5923344947735192
+imagenette,val,early,cassette player,149,0.6523076923076923
+imagenette,val,early,chain saw,129,0.3054187192118227
+imagenette,val,early,church,141,0.47101449275362317
+imagenette,val,early,French horn,143,0.5830508474576271
+imagenette,val,early,garbage truck,144,0.5379310344827586
+imagenette,val,early,gas pump,140,0.5072463768115942
+imagenette,val,early,golf ball,143,0.6859205776173285
+imagenette,val,early,parachute,144,0.6754098360655738
+imagenette,val,late,tench,144,0.6071428571428571
+imagenette,val,late,English springer,143,0.6013986013986014
+imagenette,val,late,cassette player,149,0.6467065868263473
+imagenette,val,late,chain saw,129,0.2608695652173913
+imagenette,val,late,church,141,0.5149253731343284
+imagenette,val,late,French horn,143,0.5787781350482315
+imagenette,val,late,garbage truck,144,0.5195729537366548
+imagenette,val,late,gas pump,140,0.4666666666666667
+imagenette,val,late,golf ball,143,0.6742424242424242
+imagenette,val,late,parachute,144,0.7058823529411765
+imagenette,val,multilevel,tench,144,0.9930555555555556
+imagenette,val,multilevel,English springer,143,1.0
+imagenette,val,multilevel,cassette player,149,0.9831649831649831
+imagenette,val,multilevel,chain saw,129,0.9655172413793104
+imagenette,val,multilevel,church,141,1.0
+imagenette,val,multilevel,French horn,143,0.9895470383275261
+imagenette,val,multilevel,garbage truck,144,0.993006993006993
+imagenette,val,multilevel,gas pump,140,0.9856115107913669
+imagenette,val,multilevel,golf ball,143,0.9930555555555556
+imagenette,val,multilevel,parachute,144,0.9965156794425087
+imagenette,val,deep,tench,144,0.9965156794425087
+imagenette,val,deep,English springer,143,1.0
+imagenette,val,deep,cassette player,149,0.9764309764309764
+imagenette,val,deep,chain saw,129,0.9652509652509652
+imagenette,val,deep,church,141,0.9964664310954063
+imagenette,val,deep,French horn,143,0.9964912280701754
+imagenette,val,deep,garbage truck,144,0.9895470383275261
+imagenette,val,deep,gas pump,140,0.9857142857142858
+imagenette,val,deep,golf ball,143,0.9930555555555556
+imagenette,val,deep,parachute,144,0.9861111111111112
+imagenette,val,ensemble,tench,144,0.9895470383275261
+imagenette,val,ensemble,English springer,143,1.0
+imagenette,val,ensemble,cassette player,149,0.9798657718120806
+imagenette,val,ensemble,chain saw,129,0.9615384615384616
+imagenette,val,ensemble,church,141,0.9964664310954063
+imagenette,val,ensemble,French horn,143,0.9964912280701754
+imagenette,val,ensemble,garbage truck,144,0.993006993006993
+imagenette,val,ensemble,gas pump,140,0.982078853046595
+imagenette,val,ensemble,golf ball,143,0.9930555555555556
+imagenette,val,ensemble,parachute,144,0.9930555555555556
+imagenette,val,scratch,tench,144,0.9166666666666666
+imagenette,val,scratch,English springer,143,0.8992805755395683
+imagenette,val,scratch,cassette player,149,0.8176100628930818
+imagenette,val,scratch,chain saw,129,0.6541353383458647
+imagenette,val,scratch,church,141,0.8082191780821918
+imagenette,val,scratch,French horn,143,0.8478260869565217
+imagenette,val,scratch,garbage truck,144,0.8621908127208481
+imagenette,val,scratch,gas pump,140,0.8086642599277978
+imagenette,val,scratch,golf ball,143,0.8166089965397924
+imagenette,val,scratch,parachute,144,0.8058608058608059
+imagenette,val,transfer,tench,144,0.9895470383275261
+imagenette,val,transfer,English springer,143,1.0
+imagenette,val,transfer,cassette player,149,0.9798657718120806
+imagenette,val,transfer,chain saw,129,0.9615384615384616
+imagenette,val,transfer,church,141,0.9964664310954063
+imagenette,val,transfer,French horn,143,0.9964912280701754
+imagenette,val,transfer,garbage truck,144,0.993006993006993
+imagenette,val,transfer,gas pump,140,0.982078853046595
+imagenette,val,transfer,golf ball,143,0.9930555555555556
+imagenette,val,transfer,parachute,144,0.9930555555555556
+imagenette,val,raw_equal,tench,144,0.9895470383275261
+imagenette,val,raw_equal,English springer,143,0.9861111111111112
+imagenette,val,raw_equal,cassette player,149,0.972972972972973
+imagenette,val,raw_equal,chain saw,129,0.9429657794676806
+imagenette,val,raw_equal,church,141,0.9750889679715302
+imagenette,val,raw_equal,French horn,143,0.9861111111111112
+imagenette,val,raw_equal,garbage truck,144,0.972027972027972
+imagenette,val,raw_equal,gas pump,140,0.9642857142857143
+imagenette,val,raw_equal,golf ball,143,0.9930555555555556
+imagenette,val,raw_equal,parachute,144,0.9681978798586572
+imagenette,val,raw_weighted,tench,144,0.9895470383275261
+imagenette,val,raw_weighted,English springer,143,1.0
+imagenette,val,raw_weighted,cassette player,149,0.9798657718120806
+imagenette,val,raw_weighted,chain saw,129,0.9615384615384616
+imagenette,val,raw_weighted,church,141,0.9964664310954063
+imagenette,val,raw_weighted,French horn,143,0.9964912280701754
+imagenette,val,raw_weighted,garbage truck,144,0.993006993006993
+imagenette,val,raw_weighted,gas pump,140,0.982078853046595
+imagenette,val,raw_weighted,golf ball,143,0.9930555555555556
+imagenette,val,raw_weighted,parachute,144,0.9930555555555556
+imagenette,val,scaled_equal,tench,144,0.9895470383275261
+imagenette,val,scaled_equal,English springer,143,0.993006993006993
+imagenette,val,scaled_equal,cassette player,149,0.9797297297297297
+imagenette,val,scaled_equal,chain saw,129,0.9505703422053232
+imagenette,val,scaled_equal,church,141,0.9823321554770318
+imagenette,val,scaled_equal,French horn,143,0.993006993006993
+imagenette,val,scaled_equal,garbage truck,144,0.9825783972125436
+imagenette,val,scaled_equal,gas pump,140,0.9750889679715302
+imagenette,val,scaled_equal,golf ball,143,0.9965156794425087
+imagenette,val,scaled_equal,parachute,144,0.9788732394366197
+imagenette,val,scaled_weighted,tench,144,0.9895470383275261
+imagenette,val,scaled_weighted,English springer,143,1.0
+imagenette,val,scaled_weighted,cassette player,149,0.9798657718120806
+imagenette,val,scaled_weighted,chain saw,129,0.9615384615384616
+imagenette,val,scaled_weighted,church,141,0.9964664310954063
+imagenette,val,scaled_weighted,French horn,143,0.9964912280701754
+imagenette,val,scaled_weighted,garbage truck,144,0.993006993006993
+imagenette,val,scaled_weighted,gas pump,140,0.982078853046595
+imagenette,val,scaled_weighted,golf ball,143,0.9930555555555556
+imagenette,val,scaled_weighted,parachute,144,0.9930555555555556
+imagenette,test,hsv,tench,387,0.5047318611987381
+imagenette,test,hsv,English springer,395,0.3651753325272068
+imagenette,test,hsv,cassette player,357,0.391304347826087
+imagenette,test,hsv,chain saw,386,0.19708029197080293
+imagenette,test,hsv,church,409,0.3597733711048159
+imagenette,test,hsv,French horn,394,0.3575685339690107
+imagenette,test,hsv,garbage truck,389,0.39473684210526316
+imagenette,test,hsv,gas pump,419,0.2896764252696456
+imagenette,test,hsv,golf ball,399,0.360056258790436
+imagenette,test,hsv,parachute,390,0.5544554455445545
+imagenette,test,bovw,tench,387,0.35
+imagenette,test,bovw,English springer,395,0.4503464203233256
+imagenette,test,bovw,cassette player,357,0.5696969696969697
+imagenette,test,bovw,chain saw,386,0.17785843920145192
+imagenette,test,bovw,church,409,0.35
+imagenette,test,bovw,French horn,394,0.4675925925925926
+imagenette,test,bovw,garbage truck,389,0.358974358974359
+imagenette,test,bovw,gas pump,419,0.39316239316239315
+imagenette,test,bovw,golf ball,399,0.6106508875739645
+imagenette,test,bovw,parachute,390,0.6177156177156177
+imagenette,test,early,tench,387,0.5915492957746479
+imagenette,test,early,English springer,395,0.556930693069307
+imagenette,test,early,cassette player,357,0.6313131313131313
+imagenette,test,early,chain saw,386,0.30642504118616143
+imagenette,test,early,church,409,0.5134788189987163
+imagenette,test,early,French horn,394,0.5770653514180024
+imagenette,test,early,garbage truck,389,0.5225225225225225
+imagenette,test,early,gas pump,419,0.4842370744010088
+imagenette,test,early,golf ball,399,0.708171206225681
+imagenette,test,early,parachute,390,0.6837209302325581
+imagenette,test,late,tench,387,0.572972972972973
+imagenette,test,late,English springer,395,0.5233881163084703
+imagenette,test,late,cassette player,357,0.60381861575179
+imagenette,test,late,chain saw,386,0.2331511839708561
+imagenette,test,late,church,409,0.4986225895316804
+imagenette,test,late,French horn,394,0.5566502463054187
+imagenette,test,late,garbage truck,389,0.5306633291614519
+imagenette,test,late,gas pump,419,0.4580152671755725
+imagenette,test,late,golf ball,399,0.6631853785900783
+imagenette,test,late,parachute,390,0.6783216783216783
+imagenette,test,multilevel,tench,387,0.9974226804123711
+imagenette,test,multilevel,English springer,395,0.9961977186311787
+imagenette,test,multilevel,cassette player,357,0.9817671809256662
+imagenette,test,multilevel,chain saw,386,0.9676584734799483
+imagenette,test,multilevel,church,409,0.9926829268292683
+imagenette,test,multilevel,French horn,394,0.9834815756035579
+imagenette,test,multilevel,garbage truck,389,0.9858429858429858
+imagenette,test,multilevel,gas pump,419,0.9748502994011976
+imagenette,test,multilevel,golf ball,399,0.9925
+imagenette,test,multilevel,parachute,390,0.982051282051282
+imagenette,test,deep,tench,387,0.9961389961389961
+imagenette,test,deep,English springer,395,1.0
+imagenette,test,deep,cassette player,357,0.9817158931082982
+imagenette,test,deep,chain saw,386,0.9742268041237113
+imagenette,test,deep,church,409,0.9914110429447853
+imagenette,test,deep,French horn,394,0.9835234474017744
+imagenette,test,deep,garbage truck,389,0.9896640826873385
+imagenette,test,deep,gas pump,419,0.9797377830750894
+imagenette,test,deep,golf ball,399,0.9912390488110138
+imagenette,test,deep,parachute,390,0.9871794871794872
+imagenette,test,ensemble,tench,387,0.9974226804123711
+imagenette,test,ensemble,English springer,395,1.0
+imagenette,test,ensemble,cassette player,357,0.9777158774373259
+imagenette,test,ensemble,chain saw,386,0.974025974025974
+imagenette,test,ensemble,church,409,0.996328029375765
+imagenette,test,ensemble,French horn,394,0.9898734177215189
+imagenette,test,ensemble,garbage truck,389,0.9871134020618557
+imagenette,test,ensemble,gas pump,419,0.9808153477218226
+imagenette,test,ensemble,golf ball,399,0.9949874686716792
+imagenette,test,ensemble,parachute,390,0.9884763124199744
+imagenette,test,scratch,tench,387,0.8759894459102903
+imagenette,test,scratch,English springer,395,0.8993630573248408
+imagenette,test,scratch,cassette player,357,0.8
+imagenette,test,scratch,chain saw,386,0.658974358974359
+imagenette,test,scratch,church,409,0.8446601941747572
+imagenette,test,scratch,French horn,394,0.7994825355756792
+imagenette,test,scratch,garbage truck,389,0.8411458333333334
+imagenette,test,scratch,gas pump,419,0.7633209417596035
+imagenette,test,scratch,golf ball,399,0.7995198079231692
+imagenette,test,scratch,parachute,390,0.844559585492228
+imagenette,test,transfer,tench,387,0.9974226804123711
+imagenette,test,transfer,English springer,395,0.9987357774968394
+imagenette,test,transfer,cassette player,357,0.9777158774373259
+imagenette,test,transfer,chain saw,386,0.9727626459143969
+imagenette,test,transfer,church,409,0.996328029375765
+imagenette,test,transfer,French horn,394,0.9898734177215189
+imagenette,test,transfer,garbage truck,389,0.9871134020618557
+imagenette,test,transfer,gas pump,419,0.9808153477218226
+imagenette,test,transfer,golf ball,399,0.9937106918238994
+imagenette,test,transfer,parachute,390,0.9872122762148338
+imagenette,test,raw_equal,tench,387,0.9910371318822023
+imagenette,test,raw_equal,English springer,395,0.9886792452830189
+imagenette,test,raw_equal,cassette player,357,0.9706293706293706
+imagenette,test,raw_equal,chain saw,386,0.9494163424124513
+imagenette,test,raw_equal,church,409,0.9803921568627451
+imagenette,test,raw_equal,French horn,394,0.9708491761723701
+imagenette,test,raw_equal,garbage truck,389,0.9713541666666666
+imagenette,test,raw_equal,gas pump,419,0.9542168674698795
+imagenette,test,raw_equal,golf ball,399,0.9775561097256857
+imagenette,test,raw_equal,parachute,390,0.9782886334610472
+imagenette,test,raw_weighted,tench,387,0.9974226804123711
+imagenette,test,raw_weighted,English springer,395,1.0
+imagenette,test,raw_weighted,cassette player,357,0.9777158774373259
+imagenette,test,raw_weighted,chain saw,386,0.974025974025974
+imagenette,test,raw_weighted,church,409,0.996328029375765
+imagenette,test,raw_weighted,French horn,394,0.9898734177215189
+imagenette,test,raw_weighted,garbage truck,389,0.9871134020618557
+imagenette,test,raw_weighted,gas pump,419,0.9808153477218226
+imagenette,test,raw_weighted,golf ball,399,0.9949874686716792
+imagenette,test,raw_weighted,parachute,390,0.9884763124199744
+imagenette,test,scaled_equal,tench,387,0.9961389961389961
+imagenette,test,scaled_equal,English springer,395,0.9936948297604036
+imagenette,test,scaled_equal,cassette player,357,0.9734265734265735
+imagenette,test,scaled_equal,chain saw,386,0.9648894668400521
+imagenette,test,scaled_equal,church,409,0.9853300733496333
+imagenette,test,scaled_equal,French horn,394,0.9796437659033079
+imagenette,test,scaled_equal,garbage truck,389,0.9806451612903225
+imagenette,test,scaled_equal,gas pump,419,0.9699157641395909
+imagenette,test,scaled_equal,golf ball,399,0.9887920298879203
+imagenette,test,scaled_equal,parachute,390,0.9859514687100894
+imagenette,test,scaled_weighted,tench,387,0.9974226804123711
+imagenette,test,scaled_weighted,English springer,395,1.0
+imagenette,test,scaled_weighted,cassette player,357,0.9777158774373259
+imagenette,test,scaled_weighted,chain saw,386,0.974025974025974
+imagenette,test,scaled_weighted,church,409,0.996328029375765
+imagenette,test,scaled_weighted,French horn,394,0.9898734177215189
+imagenette,test,scaled_weighted,garbage truck,389,0.9871134020618557
+imagenette,test,scaled_weighted,gas pump,419,0.9808153477218226
+imagenette,test,scaled_weighted,golf ball,399,0.9949874686716792
+imagenette,test,scaled_weighted,parachute,390,0.9884763124199744

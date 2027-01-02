@@ -1,0 +1,6 @@
+dataset,group,sample_id,truth,scratch,transfer,deep,ensemble
+food101,Correction,sushi/1383396,sushi,sushi,tacos,sushi,sushi
+food101,Regression,tacos/155635,tacos,waffles,tacos,waffles,waffles
+food101,Both wrong,sushi/105070,sushi,takoyaki,takoyaki,sushi,takoyaki
+imagenette,Correction,n03445777/n03445777_7212.JPEG,golf ball,golf ball,parachute,golf ball,golf ball
+imagenette,Both wrong,n02979186/n02979186_13510.JPEG,cassette player,English springer,French horn,French horn,French horn
